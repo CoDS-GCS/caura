@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "7405e8b1",
+    "type": "multi-session",
+    "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+    "gold_answer": "Yes.",
+    "our_prediction": "While you mentioned receiving a 40% discount on your first HelloFresh order, the chat history does not specify what discount (or percentage discount) you received on your first UberEats order (only noting a 20% discount on an order the previous week). Consequently, it cannot be determined whether the discount on your first HelloFresh order was higher than the discount on your first UberEats order.",
+    "authors_prediction": "It cannot be determined whether you received a higher percentage discount on your first HelloFresh order compared to your first UberEats order, as you did not mention this information in the chat history.\n\nWhile you noted that you received a 40% discount on your first HelloFresh order, the chat history does not specify the percentage discount you received on your first UberEats order (it only mentions that you received a 20% discount on an UberEats order from the previous week).",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "no"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": true
+      }
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "trace": "../traces/7405e8b1.json"
+  }
+]

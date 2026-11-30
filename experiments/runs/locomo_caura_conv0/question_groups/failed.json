@@ -1,0 +1,512 @@
+[
+  {
+    "question_id": "conv0_q005_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie run a charity race?",
+    "gold_answer": "The sunday before 25 May 2023",
+    "our_prediction": "Melanie ran the charity race on the Saturday before May 25, 2023, specifically on May 20, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q005_cat2.json"
+  },
+  {
+    "question_id": "conv0_q018_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "Where has Melanie camped?",
+    "gold_answer": "beach, mountains, forest",
+    "our_prediction": "Melanie has camped in the mountains, in the forest, and at the beach.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 1,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": "judge_disagreement",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:16",
+        "D4:6",
+        "D8:32"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q018_cat1.json"
+  },
+  {
+    "question_id": "conv0_q028_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline go to the adoption meeting?",
+    "gold_answer": "The friday before 15 July 2023",
+    "our_prediction": "Caroline attended the adoption meeting on Friday, 7 July 2023 (referred to as \"last Friday\" relative to Saturday, 15 July 2023).",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": "judge_disagreement",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q028_cat2.json"
+  },
+  {
+    "question_id": "conv0_q059_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Caroline be considered religious?",
+    "gold_answer": "Somewhat, but not extremely religious",
+    "our_prediction": "The chats do not explicitly state whether Caroline is religious, but they provide the following relevant context:\n\n* She owns a necklace given to her by her grandma in Sweden that represents love, faith, and strength, serving as a reminder of her roots and family support.\n* She created a stained glass window for a local church that depicts time changing lives and symbolizes her journey as a transgender woman accepting growth and change.\n* She had a negative encounter during a hike with a group of religious conservatives whose upsetting remarks caused her to reflect on how much work remains for LGBTQ rights.\n* She does not mention practicing any religion, attending religious services, or identifying as religious, focusing instead on art, LGBTQ+ advocacy, community, and personal authenticity.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:19",
+        "D12:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q059_cat3.json"
+  },
+  {
+    "question_id": "conv0_q066_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What does Melanie do with her family on hikes?",
+    "gold_answer": "Roast marshmallows, tell stories",
+    "our_prediction": "When hiking with her family, Melanie hikes in the mountains and explores forests as a way to connect with nature and each other. Additionally, they explore nature and hike to see the views from the top.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:4",
+        "D10:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q066_cat1.json"
+  },
+  {
+    "question_id": "conv0_q076_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "When did Melanie go on a hike after the roadtrip?",
+    "gold_answer": "19 October 2023",
+    "our_prediction": "Based on the provided facts, the chat history does not mention Melanie going on a hike after the roadtrip. It only mentions that she went camping/out in nature on 19 October, 2023, to relax after the trip.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 1,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": "judge_disagreement",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:17"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q076_cat1.json"
+  },
+  {
+    "question_id": "conv0_q077_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Melanie go on another roadtrip soon?",
+    "gold_answer": "Likely no; since this one went badly",
+    "our_prediction": "Based on the chat history, Melanie does not state whether or not she would go on another road trip soon. She did mention that her recent road trip was a very scary experience because her son got into an accident, but she has not shared any upcoming plans regarding another road trip.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": "judge_disagreement",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:3",
+        "D18:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q077_cat3.json"
+  },
+  {
+    "question_id": "conv0_q085_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What are Caroline's plans for the summer?",
+    "gold_answer": "researching adoption agencies",
+    "our_prediction": "Caroline's primary stated plan for the summer was researching adoption agencies to fulfill her dream of having a family and giving a loving home to kids in need. Additionally, Caroline and Melanie discussed planning a special outing or trip just between the two of them that summer to catch up and explore nature.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 1,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": "judge_disagreement",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q085_cat4.json"
+  },
+  {
+    "question_id": "conv0_q112_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Mel and her kids paint in their latest project in July 2023?",
+    "gold_answer": "a sunset with a palm tree",
+    "our_prediction": "Melanie and her kids painted flowers that they found, creating a nature-inspired painting with bold colors.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:6"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q112_cat4.json"
+  },
+  {
+    "question_id": "conv0_q133_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What precautionary sign did Melanie see at the café?",
+    "gold_answer": "A sign stating that someone is not being able to leave",
+    "our_prediction": "Based on the chat history, it is not specified what the precautionary sign at the café said or depicted; it is only noted that Melanie shared a photo of a thoughtful sign that she described as just a precaution.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:16"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q133_cat4.json"
+  },
+  {
+    "question_id": "conv0_q138_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+    "gold_answer": "An abstract painting with blue streaks on a wall.",
+    "our_prediction": "Caroline did not share a painting with Melanie on October 13, 2023. Instead, Melanie was the one who shared paintings (one inspired by sunsets and an abstract one with blue streaks), while Caroline only shared a drawing inspired by a transgender poetry reading.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q138_cat4.json"
+  },
+  {
+    "question_id": "conv0_q140_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did the posters at the poetry reading say?",
+    "gold_answer": "\"Trans Lives Matter\"",
+    "our_prediction": "Based on the chat history, the exact text, words, or slogans written on the posters at the poetry reading are not specified; it is only noted that Caroline described them as having \"so much pride and strength.\"",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:19"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q140_cat4.json"
+  },
+  {
+    "question_id": "conv0_q144_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie's son handle the accident?",
+    "gold_answer": "He was scared but reassured by his family",
+    "our_prediction": "Based on the conversational evidence, the chat history does not specify how Melanie's son himself handled the accident; it only mentions that he was okay and that the other children were scared but reassured by Melanie and her partner.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:6",
+        "D18:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q144_cat4.json"
+  },
+  {
+    "question_id": "conv0_q151_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Melanie do after the road trip to relax?",
+    "gold_answer": "Went on a nature walk or hike",
+    "our_prediction": "After the road trip, Melanie went on a camping trip with her family to relax and recharge.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "WRONG",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 0,
+      "majority_label": "WRONG",
+      "correct": false
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:17"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q151_cat4.json"
+  }
+]

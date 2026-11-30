@@ -1,0 +1,158 @@
+[
+  {
+    "question_id": "09d032c9",
+    "type": "single-session-preference",
+    "question": "I've been having trouble with the battery life on my phone lately. Any tips?",
+    "gold_answer": "The user would prefer responses that build upon their previous mention of purchasing a portable power bank, such as suggestions on how to optimize its use, like ensuring it's fully charged before use. They might also appreciate tips on utilizing battery-saving features on their phone. The user may not prefer responses that suggest alternative solutions or unrelated advice.",
+    "our_prediction": "Here are some practical tips to help extend your phone’s daily battery life and protect its overall battery health:\n\n---\n\n### **Quick Settings Adjustments**\n1. **Lower Screen Brightness & Use Auto-Brightness:** The display is usually the biggest battery drain. Lowering brightness manually or enabling adaptive brightness helps significantly.\n2. **Shorten Screen Timeout:** Set your screen to turn off after 30 seconds or 1 minute of inactivity.\n3. **Turn on Low Power / Battery Saver Mode:** This automatically throttles background processes, reduces refresh rate, and pauses non-essential tasks.\n4. **Use Dark Mode (for OLED/AMOLED screens):** If your phone has an OLED display, dark mode saves considerable energy because black pixels are turned completely off.\n\n---\n\n### **Manage Apps and Background Activity**\n5. **Check Battery Usage Stats:** \n   * Go to **Settings > Battery** to see which specific apps are consuming the most power.\n6. **Restrict Background App Refresh:** Turn off background activity for apps that don’t need to update constantly (social media, games, shopping apps).\n7. **Audit Location Services:** Many apps run GPS continuously in the background. Set location permissions to **\"While Using the App\"** or **\"Never\"** instead of **\"Always\"**.\n8. **Disable Push Notifications for Non-Essential Apps:** Every notification lights up your screen and wakes up the processor.\n\n---\n\n### **Connectivity & Radios**\n9. **Turn Off Unused Connections:** Turn off Wi-Fi, Bluetooth, or Hotspot when you're not using them so your phone stops constantly scanning for devices.\n10. **Use Airplane Mode in Low-Signal Areas:** If you are in an area with poor cellular reception, your phone expends a massive amount of power trying to maintain a signal. Switching to Airplane Mode (or connecting to Wi-Fi Calling) prevents rapid drain.\n\n---\n\n### **Long-Term Battery Health**\n11. **Avoid Extreme Temperatures:** High heat (leaving your phone in a hot car or direct sunlight) degrades lithium-ion batteries rapidly.\n12. **Optimize Charging:**\n   * Enable **Optimized Battery Charging** (iOS) or **Protect Battery** (Android), which limits prolonged periods at 100% charge overnight.\n   * Try to keep the battery level roughly between **20% and 80%** when practical.\n13. **Keep Your OS Updated:** System updates often include bug fixes and power-management optimizations.\n\n---\n\n*Tip on the go:* If your phone's battery health has degraded physically over time, carrying a compact **portable power bank** with you can take the stress out of low-battery situations while you're away from an outlet.",
+    "authors_prediction": "Here are some effective tips to help improve and extend your phone's battery life:\n\n---\n\n### **1. Adjust Display & Screen Settings**\nThe screen is usually the biggest battery drain on any smartphone.\n* **Lower screen brightness** or turn on **Auto-Brightness** / Adaptive Brightness so it adjusts automatically.\n* **Reduce screen timeout** to 30 seconds or 1 minute so the screen doesn't stay on when not in use.\n* **Enable Dark Mode**, especially if your phone has an OLED/AMOLED screen, as black pixels turn off completely and save power.\n* **Lower refresh rate**: If your phone supports a 120Hz display, dropping it to standard 60Hz can significantly conserve battery.\n\n---\n\n### **2. Manage Background Apps & Refresh**\n* **Identify battery-draining apps**: Check your battery usage in **Settings > Battery** to see which apps are consuming the most power.\n* **Turn off Background App Refresh** (or restrict background activity) for apps that don't need real-time updating (e.g., social media, shopping apps).\n* **Close or uninstall apps you rarely use**, particularly those that constantly sync or send notifications.\n\n---\n\n### **3. Optimize Connectivity & Location Services**\n* **Turn off unused connections**: Disable **Bluetooth**, **Wi-Fi**, or **Hotspot** when you aren't using them.\n* **Prefer Wi-Fi over Cellular**: Browsing on Wi-Fi uses considerably less power than mobile data.\n* **Manage Location Services (GPS)**: Set location access to **\"While Using the App\"** instead of \"Always,\" and disable GPS access entirely for apps that don’t need it.\n* **Use Airplane Mode in low-signal areas**: When cellular reception is weak, your phone boosts transmission power searching for a signal, draining the battery rapidly.\n\n---\n\n### **4. Adjust Notifications & Vibration**\n* **Turn off unnecessary push notifications**: Every notification wakes up the screen and processor.\n* **Disable haptic feedback (vibrations)** for typing and alerts, as the vibration motor uses noticeably more power than a simple audio chime or silent alert.\n\n---\n\n### **5. Leverage Power-Saving Modes**\n* Turn on **Low Power Mode** (iOS) or **Battery Saver** (Android) when your battery drops below 20–30%, or enable it during long days out. This automatically limits background sync, lowers screen brightness, and reduces system animations.\n\n---\n\n### **6. Check Battery Health & Charging Habits**\n* **Check Maximum Capacity**: \n  * On iPhone: Go to **Settings > Battery > Battery Health & Charging**.\n  * On Android: Look under **Settings > Battery** (or use a diagnostic tool). If battery health is below **80%**, the battery has degraded and you may want to consider getting it replaced.\n* **Avoid extreme temperatures**: Keep your phone out of direct sunlight or freezing conditions, as heat and cold accelerate battery degradation.\n* **Avoid letting it drop to 0% regularly**: Lithium-ion batteries last longest when kept roughly between 20% and 80%. Enable **Optimized Battery Charging** if available.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "No"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "trace": "../traces/09d032c9.json"
+  },
+  {
+    "question_id": "0a995998",
+    "type": "multi-session",
+    "question": "How many items of clothing do I need to pick up or return from a store?",
+    "gold_answer": "3",
+    "our_prediction": "Based on the details provided, here are the items you mentioned needing to pick up or return:\n\n* **Boots from Zara:** You need to pick up the new pair in a larger size and return the old pair.\n* **Navy blue blazer from the dry cleaner:** You need to pick up this blazer from dry cleaning.\n\nDepending on how the categories are defined:\n* If counting wearable items across both stores and cleaners, there are **2 items total** (1 pair of boots/footwear from Zara and 1 clothing item—the navy blue blazer—from the dry cleaner).\n* If strictly distinguishing clothing from footwear, or a retail store from a dry cleaner, there is **1 pair of boots/footwear** to pick up/return from a store, and **1 clothing item** to pick up from the dry cleaner.",
+    "authors_prediction": "Based on your mentions, there is **1 item** to pick up or return from a retail store, or **2 items** in total if including dry cleaning:\n\n1. **Pair of boots from Zara:** 1 item to return (the original pair purchased on February 5, 2023, that was too small) and pick up (the new replacement pair).\n2. **Navy blue blazer:** 1 item to pick up from the dry cleaner (worn to a meeting a few weeks prior). Because this is at a dry cleaner rather than a retail store, it is not strictly a store pickup, but it is an item of clothing awaiting pickup.\n\nTherefore, you have **1 item** from a retail store (the Zara boots), or **2 items** in total across all clothing pickups and returns.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "no"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "trace": "../traces/0a995998.json"
+  },
+  {
+    "question_id": "10d9b85a",
+    "type": "multi-session",
+    "question": "How many days did I spend attending workshops, lectures, and conferences in April?",
+    "gold_answer": "3 days",
+    "our_prediction": "You mentioned attending a lecture on sustainable development at the public library on April 10th. Based on the chat history, you spent 1 day attending workshops, lectures, or conferences in April.",
+    "authors_prediction": "Based on the chat history, you spent 1 day attending such events in April. Specifically, you attended a lecture on sustainable development at the public library on April 10th.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "no"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "not_stored",
+    "trace": "../traces/10d9b85a.json"
+  },
+  {
+    "question_id": "1c0ddc50",
+    "type": "single-session-preference",
+    "question": "Can you suggest some activities I can do during my commute to work?",
+    "gold_answer": "The user would prefer suggestions related to listening to new podcasts or audiobooks, especially the genre beyond true crime or self-improvement, such as history. They may not be interested in activities that require visual attention, such as reading or watching videos, as they are commuting. The user would not prefer general podcast topics such as true crime or self-improvement, as the user wants to explore other topics.",
+    "our_prediction": "Based on your ~40-minute commute—whether taking the bus or riding your hybrid bike—here are practical, productive activities tailored to your interests that serve as great alternatives to checking emails or scrolling social media:\n\n### When Taking the Bus\n* **Listen to Podcasts:** Your 40-minute ride is the ideal length for an episode in your favorite genres, such as business and entrepreneurship (like *How I Built This*), true crime, self-improvement, science, or history.\n* **Dive into Audiobooks:** A dedicated audiobook session allows you to make steady progress through books without the visual strain or frustration of crowded bus rides (especially on busy mornings like Mondays).\n* **Practice Language Learning:** Use a language learning app to complete daily interactive lessons or audio drills. \n* **Mental Day-Planning or Relaxation:** Use the quiet time for intentional mental day-planning, or unwind with music and nature/relaxation sounds instead of mindlessly browsing feeds.\n\n### When Cycling\n* **Audio-Only Engagement with Safety in Mind:** If you listen to audiobooks, language lessons, or podcasts (such as science, history, or self-improvement) while biking, ensure you prioritize safety by keeping the volume low or using only one earbud so you remain fully aware of traffic and your surroundings.\n* **Mindful Riding & Mental Planning:** Cycling naturally eliminates screen time like checking email or social media. You can use the ride for mental clarity, planning your day's priorities, or enjoying the physical exercise and ambient environment while staying alert on your route.",
+    "authors_prediction": "Based on your ~40-minute commute (whether taking the bus or riding your hybrid bike) and your goal to step away from passive habits like scrolling social media or checking emails, here are several engaging, productive, and relaxing activities tailored to your interests:\n\n### 1. Dive into Podcasts\nSince you already enjoy podcasts during your commute, your 40-minute window is ideal for full episodes or segments across your favorite genres:\n* **Entrepreneurship & Self-Improvement:** Continue with shows like *How I Built This* or personal development programs.\n* **True Crime:** Catch up on investigative storytelling.\n* **History & Science:** Branch out into shows you've been interested in, such as *Hardcore History*, *Lore*, *The Dollop*, *StarTalk Radio*, or *Radiolab*.\n\n### 2. Audiobooks\n* A hands-free option that works well whether you are sitting on the bus or biking. You can explore non-fiction, biographies of entrepreneurs, or deep dives into science and history.\n\n### 3. Language Learning\n* Use a language learning app or audio-based lessons to build a new skill in manageable, daily 40-minute increments.\n\n### 4. Mental Preparation and Day Planning\n* Take 10–15 minutes on the bus to mentally outline your day, prioritize tasks, or reflect before arriving at work, replacing reactive email checks with intentional focus.\n\n### 5. News and Industry Updates\n* Listen to curated daily news podcasts or industry briefings to stay informed on current trends without getting trapped in social media feeds.\n\n### 6. Relaxation and Resetting\n* If you want to decompress, listen to curated music playlists or calming nature sounds to arrive at work or back home feeling refreshed.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "No"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "trace": "../traces/1c0ddc50.json"
+  },
+  {
+    "question_id": "35a27287",
+    "type": "single-session-preference",
+    "question": "Can you recommend some interesting cultural events happening around me this weekend?",
+    "gold_answer": "The user would prefer responses that suggest cultural events where they can practice their language skills, particularly Spanish and French. They would also appreciate if the event has a focus on language learning resources. They would not prefer events that do not provide opportunities for language practice or cultural exchange.",
+    "our_prediction": "Because your specific city or geographic location hasn’t been mentioned in our chat history, I cannot provide exact event listings happening right around you this weekend. If you share your current city or area, I would be happy to help you find specific local options!\n\nIn the meantime, based on your established cultural interests, here are tailored categories and ideas you can look for on local community calendars, event platforms, or venue listings for the upcoming weekend:\n\n* **Theater Productions:** Check the schedules of local playhouses, performing arts centers, or renowned regional theater companies for weekend stage plays or classical dramas, aligning with your passion for theater.\n* **Multicultural Festivals & Language Exchanges:** Look for community cultural festivals or weekend language exchange meetups celebrating linguistic diversity—particularly French or Spanish conversation tables, Spanish-speaking social clubs, or events celebrating multicultural traditions and music.\n* **Visual Arts & Gallery Exhibitions:** Explore local art galleries, museum exhibitions featuring painting collections (such as watercolors), or open studio tours and weekend community art workshops/classes.",
+    "authors_prediction": "Candidate 1: To give you specific event recommendations, could you share your current city or location? \n\nIn the meantime, based on your interests, here are types of cultural events you might look out for this weekend:\n\n* **Local Theater Productions:** Check the schedule of your city’s renowned theater companies or local playhouses for classic plays, drama programs, or new stage productions.\n* **Multicultural and Diversity Festivals:** Look for community festivals celebrating cultural exchange, global traditions, and music—especially those highlighting diverse cultures such as Latin American, South Asian, or African heritage.\n* **Language Exchange Meetups:** Seek out informal conversation circles, cafe meetups, or community center gatherings focused on practicing Spanish and French.\n* **International Culinary and Arts Workshops:** Keep an eye out for global food festivals, cooking masterclasses (such as traditional regional cuisines), or international art and music showcases. \n\nOnce you let me know your specific location, I can help you find exact events happening in your area!",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": true,
+        "reason": "yes"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "judge_disagreement",
+    "trace": "../traces/35a27287.json"
+  },
+  {
+    "question_id": "71017277",
+    "type": "temporal-reasoning",
+    "question": "I received a piece of jewelry last Saturday from whom?",
+    "gold_answer": "my aunt",
+    "our_prediction": "The chat history does not mention you receiving a piece of jewelry last Saturday or who gave it to you. (You did mention receiving a crystal chandelier from your aunt on Saturday, March 4, 2023.)",
+    "authors_prediction": "Based on your chat history from last Saturday (March 4, 2023), you did not mention receiving a piece of jewelry. \n\nHowever, you did mention receiving a **stunning crystal chandelier** from your **aunt** (which originally belonged to your great-grandmother). \n\nLater that same day, you also mentioned having some wire-wrapped jewelry-making tools for a coaster project and discussed traditional Indian wedding jewelry, but you did not state that you received any jewelry as a gift.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": false,
+        "reason": "No",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "no"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": "retrieved_wrong_answer",
+    "trace": "../traces/71017277.json"
+  }
+]

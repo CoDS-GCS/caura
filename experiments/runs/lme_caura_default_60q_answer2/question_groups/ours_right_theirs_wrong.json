@@ -1,0 +1,80 @@
+[
+  {
+    "question_id": "618f13b2",
+    "type": "knowledge-update",
+    "question": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?",
+    "gold_answer": "six",
+    "our_prediction": "You most recently stated on May 30, 2023 (at 22:16 UTC) that you had worn your new black Converse Chuck Taylor All Star sneakers four times (including to your friend's birthday party the previous Saturday). However, earlier that same day (at 17:45 UTC), you mentioned having worn them six times after running errands.",
+    "authors_prediction": "Based on your chat history, there is a discrepancy in your statements: earlier on May 30, 2023 (17:45 UTC), you mentioned that you had worn your new black Converse sneakers six times, but later that same day (22:16 UTC), you stated you had worn your new black Converse Chuck Taylor All Star sneakers four times. According to your latest statement, you have worn them four times.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": true,
+        "reason": "Yes",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": true,
+        "reason": "Yes"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": null,
+    "trace": "../traces/618f13b2.json"
+  },
+  {
+    "question_id": "778164c6",
+    "type": "single-session-assistant",
+    "question": "I was looking back at our previous conversation about Caribbean dishes and I was wondering, what was the name of that Jamaican dish you recommended I try with snapper that has fruit in it?",
+    "gold_answer": "Grilled Snapper with Mango Salsa",
+    "our_prediction": "No Jamaican dish featuring snapper and fruit was recommended in our conversation. What was actually discussed was Escovitch Fish (a Jamaican fried snapper dish recommended for you to try first), Grilled Snapper with Mango Salsa (a Caribbean snapper dish featuring fruit), and Ackee and Saltfish (Jamaica's national dish made with fruit and salted codfish).",
+    "authors_prediction": "No Jamaican snapper dish containing fruit was recommended in the previous conversation.\n\nTo clarify the details from our prior discussion:\n- **Escovitch Fish** was the recommended Jamaican snapper dish, which is prepared with pickled vegetables rather than fruit.\n- **Grilled Snapper with Mango Salsa** was mentioned as a Caribbean dish made with snapper and fruit, but it was not identified specifically as Jamaican.\n- **Ackee and Saltfish** was recommended as a Jamaican dish featuring fruit (the ackee tree fruit), but it is made with salted codfish rather than snapper.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": true,
+        "reason": "Yes.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": false,
+        "reason": "no"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": null,
+    "trace": "../traces/778164c6.json"
+  },
+  {
+    "question_id": "caf03d32",
+    "type": "single-session-preference",
+    "question": "I've been struggling with my slow cooker recipes. Any advice on getting better results?",
+    "gold_answer": "The user would prefer responses that provide tips and advice specifically tailored to their slow cooker experiences, utilizing their recent success with beef stew and interest in making yogurt in the slow cooker. They might not prefer general slow cooker recipes or advice unrelated to their specific experiences and interests.",
+    "our_prediction": "Here are several practical tips and best practices to get better results from your slow cooker, tailored to what you have been cooking and exploring:\n\n### 1. General Slow Cooking Best Practices\n* **Watch the Liquid Levels:** Slow cookers trap steam, meaning very little liquid evaporates. Reduce liquids (broth, water, sauces) compared to standard stovetop or oven recipes, usually by about one-third to one-half, to avoid watery dishes.\n* **Keep the Lid Closed:** Every time the lid is removed, the slow cooker loses significant heat and can add 15 to 20 minutes to the total cooking time.\n* **Layer Wisely:** Dense root vegetables (potatoes, carrots, onions) take longer to cook than meat and should be placed at the bottom and sides where heat is strongest.\n\n### 2. Tips for Beef Stew & Meat Dishes\n* **Sear Before Slow Cooking:** As with your beef stew, browning meat in a skillet beforehand develops deep flavors through caramelization and helps render excess fat.\n* **Thickening at the End:** If your stew turns out thinner than desired, remove the lid during the last 30 minutes, or stir in a cornstarch slurry or flour paste toward the end of cooking.\n\n### 3. Tips for Plant-Based, Vegan, and Vegetarian Cooking\n* **Stagger Cooking Times for Vegetables:** Unlike hearty cuts of beef, tender vegetables (zucchini, bell peppers, spinach, peas) can turn mushy if cooked for 6–8 hours. Add sturdy ingredients (lentils, beans, sweet potatoes) early, and stir in delicate vegetables and fresh herbs during the final 30 to 45 minutes.\n* **Pre-cook or Soak Dried Beans:** Certain dried beans (especially kidney beans) must be boiled vigorously on the stovetop first to eliminate toxins before slow cooking.\n* **Add Acid and Freshness Last:** Plant-based dishes can taste flat after hours of simmering. Brighten them right before serving with a splash of citrus juice (lemon/lime), vinegar, or fresh herbs.\n\n### 4. Tips for Slow Cooker Cashew Yogurt\n* **Precise Temperature Control:** Live cultures are sensitive to heat. When culturing cashew milk yogurt, ensure the slow cooker doesn't get too warm (keep it between 105°F–110°F / 40°C–43°C), using the \"warm\" setting wrapped in towels or turning the unit off once the base is heated.\n* **Cool Before Adding Cultures:** Always let the cashew base cool below 110°F before whisking in your starter culture so you do not kill the beneficial bacteria.\n* **Straining for Thickness:** Cashew yogurt doesn't separate whey in the exact same manner as dairy milk, but using a fine nut milk bag or multiple layers of cheesecloth in a colander will help remove excess liquid and achieve a thick, creamy consistency.",
+    "authors_prediction": "Here are practical tips to help you get better results with your slow cooker recipes, tailored to your cooking experience and goals:\n\n1. **Adjust Liquids for Plant-Based Dishes:** \n   Since you have been focusing on eating more plant-based and vegetarian/vegan meals, keep in mind that vegetables release a significant amount of water as they cook. Unlike meat dishes like the beef stew you made, plant-based stews and curries need much less added liquid because the slow cooker traps steam and prevents evaporation.\n\n2. **Layer and Stagger Ingredients:** \n   Hearty root vegetables (such as potatoes and carrots) and dried legumes cook slowly and should be placed at the bottom where heat is most direct. More delicate vegetables (like spinach, bell peppers, or peas) should be added during the last 20–30 minutes to prevent them from becoming mushy or losing their texture.\n\n3. **Pre-Cook Aromatics and Spices:** \n   Much like searing beef brings out deeper flavors in a stew, taking a few minutes to sauté onions, garlic, and whole spices before adding them to the cooker significantly elevates the flavor profile of vegetarian dishes. \n\n4. **Add Finishing Acid and Fresh Herbs:** \n   Long cooking times can mute bright flavors. Finish your plant-based dishes with a squeeze of fresh lemon or lime juice, a splash of vinegar, or chopped fresh herbs right before serving.\n\n5. **Temperature Management for Making Yogurt:** \n   When using the slow cooker for delicate projects like plant-based or cashew-based yogurt, temperature control is essential. Ensure the mixture cools to the appropriate incubation temperature before introducing active cultures, and use the \"warm\" setting or insulate the cooker with a towel after turning it off to maintain steady warmth without overheating.",
+    "our_verdicts": {
+      "gpt-4o": {
+        "correct": true,
+        "reason": "Yes.",
+        "model_resolved": "gpt-4o-2024-08-06"
+      },
+      "gemini-3.5-flash-lite": {
+        "correct": true,
+        "reason": "yes"
+      }
+    },
+    "their_verdict": {
+      "gpt-4o": {
+        "correct": false
+      }
+    },
+    "failure_label": null,
+    "trace": "../traces/caf03d32.json"
+  }
+]

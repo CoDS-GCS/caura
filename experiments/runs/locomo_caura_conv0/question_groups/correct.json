@@ -1,0 +1,5010 @@
+[
+  {
+    "question_id": "conv0_q000_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline go to the LGBTQ support group?",
+    "gold_answer": "7 May 2023",
+    "our_prediction": "Caroline went to the LGBTQ support group on May 7, 2023 (yesterday relative to May 8, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D1:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q000_cat2.json"
+  },
+  {
+    "question_id": "conv0_q001_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie paint a sunrise?",
+    "gold_answer": "2022",
+    "our_prediction": "Melanie painted the lake sunrise in 2022 (last year relative to May 8, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D1:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q001_cat2.json"
+  },
+  {
+    "question_id": "conv0_q002_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "What fields would Caroline be likely to pursue in her educaton?",
+    "gold_answer": "Psychology, counseling certification",
+    "our_prediction": "Caroline is likely to pursue education and career paths in counseling and mental health, particularly focused on supporting transgender and LGBTQ+ individuals with their mental health and self-acceptance.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D1:9",
+        "D1:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q002_cat3.json"
+  },
+  {
+    "question_id": "conv0_q003_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What did Caroline research?",
+    "gold_answer": "Adoption agencies",
+    "our_prediction": "Caroline researched adoption agencies, specifically looking into agencies that support LGBTQ+ individuals with adoption.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q003_cat1.json"
+  },
+  {
+    "question_id": "conv0_q004_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What is Caroline's identity?",
+    "gold_answer": "Transgender woman",
+    "our_prediction": "Caroline identifies as a transgender woman (trans woman).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D1:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q004_cat1.json"
+  },
+  {
+    "question_id": "conv0_q006_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When is Melanie planning on going camping?",
+    "gold_answer": "June 2023",
+    "our_prediction": "Based on what Melanie mentioned in May 2023, she was thinking about going camping next month, in June 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q006_cat2.json"
+  },
+  {
+    "question_id": "conv0_q007_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What is Caroline's relationship status?",
+    "gold_answer": "Single",
+    "our_prediction": "Caroline is single (and planning to pursue adoption as a single parent), having previously gone through a tough breakup.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:13",
+        "D2:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q007_cat1.json"
+  },
+  {
+    "question_id": "conv0_q008_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline give a speech at a school?",
+    "gold_answer": "The week before 9 June 2023",
+    "our_prediction": "Caroline gave her speech at the school event \"last week\" relative to June 9, 2023 (which corresponds to late May to early June 2023, approximately the first week of June 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q008_cat2.json"
+  },
+  {
+    "question_id": "conv0_q009_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline meet up with her friends, family, and mentors?",
+    "gold_answer": "The week before 9 June 2023",
+    "our_prediction": "Caroline met up with her friends, family, and mentors the week prior to June 9, 2023 (in early June / the first week of June 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q009_cat2.json"
+  },
+  {
+    "question_id": "conv0_q010_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "How long has Caroline had her current group of friends for?",
+    "gold_answer": "4 years",
+    "our_prediction": "Caroline has had her current group of friends for 4 years, since moving from her home country.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q010_cat2.json"
+  },
+  {
+    "question_id": "conv0_q011_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "Where did Caroline move from 4 years ago?",
+    "gold_answer": "Sweden",
+    "our_prediction": "Caroline moved from Sweden 4 years ago.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:13",
+        "D4:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q011_cat1.json"
+  },
+  {
+    "question_id": "conv0_q012_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "How long ago was Caroline's 18th birthday?",
+    "gold_answer": "10 years ago",
+    "our_prediction": "Caroline's 18th birthday was ten years ago (relative to June 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q012_cat2.json"
+  },
+  {
+    "question_id": "conv0_q013_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What career path has Caroline decided to persue?",
+    "gold_answer": "counseling or mental health for Transgender people",
+    "our_prediction": "Caroline has decided to pursue a career path in counseling and mental health, specifically focusing on supporting trans and LGBTQ+ individuals with self-acceptance and their mental health journeys.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:13",
+        "D1:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q013_cat1.json"
+  },
+  {
+    "question_id": "conv0_q014_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+    "gold_answer": "Likely no",
+    "our_prediction": "Based on the chat history, it is likely that Caroline would **not** have chosen to pursue counseling without the support she received. \n\nCaroline explicitly shares that her motivation to pursue a career in counseling and mental health directly stems from her own struggles and the impactful support system she had. In Session 7, she explains:\n> *\"I struggled with mental health, and support I got was really helpful. It made me realize how important it is for others to have a support system. So, I started looking into counseling and mental health career options, so I could help other people on their own journeys like I was helped.\"*\n\nShe reiterates this in Session 4, noting that experiencing firsthand how counseling and support groups improved her life inspired her desire to give that same help back to others.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:15",
+        "D3:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q014_cat3.json"
+  },
+  {
+    "question_id": "conv0_q015_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What activities does Melanie partake in?",
+    "gold_answer": "pottery, camping, painting, swimming",
+    "our_prediction": "Based on the extracted facts, Melanie partakes in the following activities:\n\n- **Running:** Runs for de-stressing/me-time and participates in charity races.\n- **Reading:** Reads books.\n- **Music:** Plays musical instruments (specifically the violin and clarinet) and attends live music concerts (such as seeing Summer Sounds and Matt Patterson).\n- **Arts and Crafts:** Engages in pottery (making bowls and plates) and paints (including landscapes, still life, nature scenes, and abstract paintings).\n- **Outdoor Activities:** Hikes in the mountains and forest, goes camping with her family (in the forest, mountains, and beach), visits the beach, and goes swimming with her kids.\n- **Family Outings:** Takes trips to parks and museums with her kids.\n- **Community Service:** Volunteers at a homeless shelter with her family.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:4",
+        "D9:1",
+        "D1:12",
+        "D1:18"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q015_cat1.json"
+  },
+  {
+    "question_id": "conv0_q016_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie sign up for a pottery class?",
+    "gold_answer": "2 July 2023",
+    "our_prediction": "Melanie signed up for the pottery class on 2 July, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q016_cat2.json"
+  },
+  {
+    "question_id": "conv0_q017_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When is Caroline going to the transgender conference?",
+    "gold_answer": "July 2023",
+    "our_prediction": "Caroline planned to attend the transgender conference in July 2023, specifically attending it on 10 July, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q017_cat2.json"
+  },
+  {
+    "question_id": "conv0_q019_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What do Melanie's kids like?",
+    "gold_answer": "dinosaurs, nature",
+    "our_prediction": "Based on the extracted conversational evidence, Melanie's kids like:\n\n* **Arts and crafts:** Going to pottery workshops, getting their hands dirty making things with clay, and painting together (especially nature-inspired paintings).\n* **Animals and dinosaurs:** Learning about animals and seeing dinosaur museum exhibits.\n* **Nature and the outdoors:** Learning new things about nature, camping, hiking, exploring the forest, visiting the Grand Canyon, going to the beach, and exploring and playing outdoors at the park.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:6",
+        "D4:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q019_cat1.json"
+  },
+  {
+    "question_id": "conv0_q020_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie go to the museum?",
+    "gold_answer": "5 July 2023",
+    "our_prediction": "Melanie went to the museum with her kids on 5 July, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q020_cat2.json"
+  },
+  {
+    "question_id": "conv0_q021_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline have a picnic?",
+    "gold_answer": "The week before 6 July 2023",
+    "our_prediction": "Caroline had a picnic the week prior to 6 July, 2023 (in late June / early July 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q021_cat2.json"
+  },
+  {
+    "question_id": "conv0_q022_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+    "gold_answer": "Yes, since she collects classic children's books",
+    "our_prediction": "Yes, Caroline is likely to have Dr. Seuss books on her bookshelf. She is building a children's library for her future kids to read to them and open up their minds. Her collection includes children's classics, educational books, and stories from various cultures, which makes classic children's authors like Dr. Seuss a likely inclusion.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q022_cat3.json"
+  },
+  {
+    "question_id": "conv0_q023_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What books has Melanie read?",
+    "gold_answer": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+    "our_prediction": "Melanie loved reading \"Charlotte's Web\" as a child.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:8",
+        "D6:10"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q023_cat1.json"
+  },
+  {
+    "question_id": "conv0_q024_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What does Melanie do to destress?",
+    "gold_answer": "Running, pottery",
+    "our_prediction": "Based on the extracted evidence, Melanie engages in several activities to destress, relax, and refresh:\n\n* **Running:** Specifically running farther serves as a great way to destress, clear her mind, and support her mental health.\n* **Reading:** Used during her daily \"me-time\" to refresh herself.\n* **Playing violin:** Part of her daily time to refresh herself and stay present for her family.\n* **Playing clarinet:** Used as a form of self-expression and a way to relax.\n* **Painting:** Serves as a way to relax after a long day and express her emotions.\n* **Pottery:** An activity she finds therapeutic, calming, and a source of peace and relaxation.\n* **Camping and spending time in nature:** Helps her reset, recharge, and refresh her soul in a peaceful, serene environment.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:22",
+        "D5:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q024_cat1.json"
+  },
+  {
+    "question_id": "conv0_q025_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline go to the LGBTQ conference?",
+    "gold_answer": "10 July 2023",
+    "our_prediction": "Caroline went to the LGBTQ conference on 10 July, 2023 (two days prior to 12 July, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q025_cat2.json"
+  },
+  {
+    "question_id": "conv0_q026_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie read the book \"nothing is impossible\"?",
+    "gold_answer": "2022",
+    "our_prediction": "Based on the chat history (from Session 7 on 12 July, 2023), Melanie mentioned that she read the book that reminds her to pursue her dreams **last year** (in **2022**).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q026_cat2.json"
+  },
+  {
+    "question_id": "conv0_q027_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Caroline pursue writing as a career option?",
+    "gold_answer": "LIkely no; though she likes reading, she wants to be a counselor",
+    "our_prediction": "Based on the chat history, no. Caroline has consistently expressed interest in pursuing a career in **counseling or mental health** (specifically supporting LGBTQ+ and transgender individuals), with no indication of wanting to pursue writing as a career.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:5",
+        "D7:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q027_cat3.json"
+  },
+  {
+    "question_id": "conv0_q029_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie go to the pottery workshop?",
+    "gold_answer": "The Friday before 15 July 2023",
+    "our_prediction": "Melanie went to the pottery workshop with her kids on \"last Friday\" relative to Saturday, 15 July, 2023, which corresponds to 14 July, 2023 (or 7 July, 2023, depending on the interpretation of \"last Friday\").",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q029_cat2.json"
+  },
+  {
+    "question_id": "conv0_q030_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Melanie be considered a member of the LGBTQ community?",
+    "gold_answer": "Likely no, she does not refer to herself as part of it",
+    "our_prediction": "Based on the chats, Melanie would not be considered a member of the LGBTQ community, but rather a supportive ally.\n\nWhile Caroline is a transgender woman and an active member and advocate in the LGBTQ community, Melanie is her supportive friend who attended Pride fest with Caroline and the group last year. Melanie has mentioned having a husband of 5 years and children, and she has not identified herself as a member of the LGBTQ community in the chat history.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [],
+      "stored": null,
+      "retrieved_in_context": null
+    },
+    "trace": "../traces/conv0_q030_cat3.json"
+  },
+  {
+    "question_id": "conv0_q031_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie go camping in June?",
+    "gold_answer": "The week before 27 June 2023",
+    "our_prediction": "Melanie went camping with her family in the mountains the week before 27 June, 2023 (in late June / the last week of June 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q031_cat2.json"
+  },
+  {
+    "question_id": "conv0_q032_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What LGBTQ+ events has Caroline participated in?",
+    "gold_answer": "Pride parade, school speech, support group",
+    "our_prediction": "Based on the conversational evidence, Caroline has participated in or attended the following LGBTQ+ events:\n\n- **Pride Parades and Fests:**\n  - A Pride fest with Melanie and friends in 2022.\n  - A pride parade in late June 2023 (and joined in a pride parade a few weeks prior to 15 July 2023).\n  - An LGBT pride event with her transgender teen mentee around June 2023.\n  - A pride parade and an advocacy event on Friday, 11 August 2023.\n  *(Note: She missed a pride parade mentioned on 20 July 2023).*\n\n- **Conferences, Workshops, and Groups:**\n  - An LGBTQ support group (mentioned in May 2023).\n  - An LGBTQ+ counseling workshop on 23 June 2023.\n  - An LGBTQ / transgender conference around 10 July 2023.\n\n- **Speaking and Cultural Events:**\n  - A school speaking event where she shared her transgender journey with students to encourage involvement in the LGBTQ community (mentioned in June 2023).\n  - A transgender poetry reading on Friday, 6 October 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:1",
+        "D8:17",
+        "D3:1",
+        "D1:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q032_cat1.json"
+  },
+  {
+    "question_id": "conv0_q033_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline go to a pride parade during the summer?",
+    "gold_answer": "The week before 3 July 2023",
+    "our_prediction": "Based on the extracted facts, Caroline attended a pride parade during the summer on two specific occasions:\n\n1. **Late June 2023:** The week prior to July 3, 2023 (also referenced on July 15, 2023, as having occurred \"a few weeks ago\").\n2. **Friday, August 11, 2023:** The Friday before August 14, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q033_cat2.json"
+  },
+  {
+    "question_id": "conv0_q034_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What events has Caroline participated in to help children?",
+    "gold_answer": "Mentoring program, school speech",
+    "our_prediction": "Based on the provided facts, Caroline has participated in the following events and activities to help children:\n\n* **LGBTQ Youth Mentorship Program:** She joined a mentorship program where she mentored a transgender teen to help build confidence and positive strategies, which included attending an LGBT pride event with her mentee.\n* **LGBTQ+ Youth Center Volunteering:** She volunteered at an LGBTQ+ youth center, where she offered guidance and support to young people, shared her story, and helped organize a talent show for the kids.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D9:2",
+        "D3:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q034_cat1.json"
+  },
+  {
+    "question_id": "conv0_q035_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie go camping in July?",
+    "gold_answer": "two weekends before 17 July 2023",
+    "our_prediction": "Based on the conversational evidence, Melanie went camping multiple times in July 2023:\n\n* **Early July (around the weekend of July 1–2, 2023):** She went camping with her family two weekends prior to July 17. Additionally, she shared a photo of her family camping at the beach on July 6, 2023.\n* **Mid-July (around July 15, 2023):** She mentioned on July 15 having gone on another camping trip in the forest.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D9:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q035_cat2.json"
+  },
+  {
+    "question_id": "conv0_q036_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline join a mentorship program?",
+    "gold_answer": "The weekend before 17 July 2023",
+    "our_prediction": "Caroline joined the mentorship program the weekend before July 17, 2023, specifically the weekend of July 15–16, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D9:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q036_cat2.json"
+  },
+  {
+    "question_id": "conv0_q037_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What did Melanie paint recently?",
+    "gold_answer": "sunset",
+    "our_prediction": "Based on the extracted evidence, Melanie's recent paintings include:\n\n- A painting inspired by sunsets (shared on October 13, 2023, painted the previous week).\n- An abstract painting featuring peaceful blue streaks alongside vibrant colors to convey tranquility and serene vibes.\n\nAdditionally, earlier in August 2023, she shared:\n- A painting of a horse (shared August 23, 2023).\n- A painting of nature/landscapes and still life (shared August 25, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [],
+      "stored": null,
+      "retrieved_in_context": null
+    },
+    "trace": "../traces/conv0_q037_cat1.json"
+  },
+  {
+    "question_id": "conv0_q038_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What activities has Melanie done with her family?",
+    "gold_answer": "Pottery, painting, camping, museum, swimming, hiking",
+    "our_prediction": "Based on the provided facts, Melanie has done the following activities with her family and kids:\n\n* **Camping:** Camped multiple times in forests, in the mountains, and at the beach, which included roasting marshmallows, telling stories around campfires, and watching the Perseid meteor shower.\n* **Hiking and Exploring:** Took her kids hiking in the mountains, exploring forests, and visiting a park to explore and play.\n* **Beach and Swimming:** Went to the beach and took her kids swimming.\n* **Road Trips:** Took a road trip to the Grand Canyon.\n* **Arts and Crafts:** Took her kids to a pottery workshop (where they made clay pots and cups) and painted nature-inspired paintings together.\n* **Museum Visits:** Took her kids to a museum to see the dinosaur exhibit.\n* **Concerts:** Attended a Matt Patterson concert to celebrate her daughter's birthday.\n* **Volunteering:** Took her family to volunteer at a homeless shelter.\n* **Family Downtime:** Played games, ate food, and hung out together.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:4",
+        "D8:6",
+        "D9:1",
+        "D6:4",
+        "D1:18",
+        "D3:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q038_cat1.json"
+  },
+  {
+    "question_id": "conv0_q039_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "In what ways is Caroline participating in the LGBTQ community?",
+    "gold_answer": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+    "our_prediction": "Based on the provided evidence, Caroline participates in the LGBTQ community in the following ways:\n\n- **Youth Mentorship and Volunteering:** She volunteers at an LGBTQ+ youth center (where she helped organize a youth talent show) and joined an LGBTQ youth mentorship program, mentoring a transgender teen.\n- **Activism:** She joined an activist group called \"Connected LGBTQ Activists,\" which holds meetings, plans events, and campaigns for equality and community support.\n- **Art and Creative Expression:** She creates, organizes, and showcases her paintings and artwork in LGBTQ art shows to promote awareness, acceptance, and trans experiences. \n- **Public Speaking:** She gave a talk at a school event sharing her transgender journey to inspire students to get involved in the LGBTQ community.\n- **Events and Pride Participation:** She attends and participates in LGBTQ+ pride events, parades, and a transgender poetry reading (including attending an LGBT pride event with her mentee).\n- **Conferences, Workshops, and Support Groups:** She attends an LGBTQ support group as well as LGBTQ+ conferences and workshops, such as an LGBTQ conference and an LGBTQ+ counseling workshop, while pursuing counseling and mental health career options to support trans and LGBTQ+ individuals.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:3",
+        "D5:1",
+        "D9:12",
+        "D9:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q039_cat1.json"
+  },
+  {
+    "question_id": "conv0_q040_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "How many times has Melanie gone to the beach in 2023?",
+    "gold_answer": "2",
+    "our_prediction": "Based on the extracted facts, Melanie mentioned going to the beach on 2 occasions/discussions in 2023, representing either 1 trip (with the second mention referring back to the recent trip) or at most 2 separate visits:\n\n1. **6 July, 2023 (Session 6):** She shared a photo of her family camping at the beach.\n2. **20 July, 2023 (Session 10):** She mentioned that they \"went to the beach recently,\" noting that they typically only go once or twice a year.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "WRONG"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:8",
+        "D6:16"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q040_cat1.json"
+  },
+  {
+    "question_id": "conv0_q041_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline join a new activist group?",
+    "gold_answer": "The Tuesday before 20 July 2023",
+    "our_prediction": "Caroline joined the new LGBTQ activist group (\"Connected LGBTQ Activists\") on a Tuesday shortly before 20 July, 2023—specifically on Tuesday, 18 July, 2023 (or Tuesday, 11 July, 2023 if referring to the previous week's Tuesday).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q041_cat2.json"
+  },
+  {
+    "question_id": "conv0_q042_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Melanie be more interested in going to a national park or a theme park?",
+    "gold_answer": "National park; she likes the outdoors",
+    "our_prediction": "Based on the conversational evidence, Melanie would be more interested in going to a national park than a theme park. She has frequently expressed a strong love for nature and the outdoors, enjoying hiking, camping trips in mountains and forests with her family, and visiting places like the Grand Canyon, whereas she has never mentioned an interest in theme parks or amusement rides.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:12",
+        "D10:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q042_cat3.json"
+  },
+  {
+    "question_id": "conv0_q043_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What kind of art does Caroline make?",
+    "gold_answer": "abstract art",
+    "our_prediction": "Based on the extracted facts, Caroline creates art across several mediums, subjects, and themes:\n\n* **Mediums:** Drawings, paintings (including abstract paintings on canvas), and stained glass.\n* **Subjects and Themes:**\n  * **Subjects:** Flowers (one of her favorites to draw), sunsets (inspired by the beach), and self-portraits (including one painted in blue).\n  * **Abstract Art:** Abstract pieces, including an abstract painting using red and blue as a form of self-expression.\n  * **LGBTQ+ and Transgender Themes:** Much of her work explores her feelings and gender identity, featuring themes of unity, strength, freedom, authenticity, womanhood, growth, change, and her journey as a transgender woman. Specific works include a painting titled *Embracing Identity*, a drawing inspired by a transgender poetry reading, paintings for an LGBTQ art show, and a stained glass window made for a local church.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D11:12",
+        "D11:8",
+        "D9:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q043_cat1.json"
+  },
+  {
+    "question_id": "conv0_q044_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When is Melanie's daughter's birthday?",
+    "gold_answer": "13 August",
+    "our_prediction": "Melanie celebrated her daughter's birthday on the night of August 13, 2023 (the evening before August 14, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D11:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q044_cat2.json"
+  },
+  {
+    "question_id": "conv0_q045_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline attend a pride parade in August?",
+    "gold_answer": "The Friday before 14 August 2023",
+    "our_prediction": "Caroline attended the pride parade on Friday, 11 August, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D11:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q045_cat2.json"
+  },
+  {
+    "question_id": "conv0_q046_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Melanie be considered an ally to the transgender community?",
+    "gold_answer": "Yes, she is supportive",
+    "our_prediction": "Based on the conversations, Melanie would be considered an ally to the transgender community. The evidence shows her consistent support across several areas:\n\n- **Verbal Support and Validation of Caroline's Identity and Transition Journey:** \n  - On 9 June 2023, Melanie thanked Caroline for letting her \"join your journey,\" expressing pride in being \"part of the difference you're making\" and stating, \"We can make a real impact together!\"\n  - On 25 August 2023, Melanie told Caroline, \"I'm in awe of your courage as a trans person,\" and supported Caroline's art reflecting her journey as a transgender woman and promoting acceptance.\n  - On 13 September 2023, when Caroline discussed a painting symbolizing smashing the binary gender system as a trans woman, Melanie validated her by saying, \"I'm super proud of you for being your true self.\"\n\n- **Encouragement of Trans Advocacy and Visibility:**\n  - On 9 June 2023, after Caroline spoke about her transgender journey at a school event, Melanie praised her for spreading awareness, remarking that \"Conversations about gender identity and inclusion are so necessary\" and adding, \"Talking about inclusivity and acceptance is crucial, and you're so brave to speak up for the trans community.\"\n  - On 17 July 2023, Melanie actively engaged, encouraged Caroline when she mentioned mentoring a transgender teen, and praised Caroline's artwork representing LGBTQ unity and strength.\n  - On 25 August 2023, Melanie supported Caroline's participation in an LGBTQ art show, affirming that \"the LGBTQ community needs more platforms like this!\"\n  - On 13 October 2023, Melanie expressed enthusiasm about Caroline attending a transgender poetry reading to celebrate identity.\n\n- **Attendance at Pride:**\n  - On 17 August 2023, Caroline recalled having a blast with Melanie at a Pride festival the previous year, which Melanie confirmed had been \"a blast\" with the whole gang.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [],
+      "stored": null,
+      "retrieved_in_context": null
+    },
+    "trace": "../traces/conv0_q046_cat3.json"
+  },
+  {
+    "question_id": "conv0_q047_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "Who supports Caroline when she has a negative experience?",
+    "gold_answer": "Her mentors, family, and friends",
+    "our_prediction": "Based on the chat history, when Caroline has negative experiences (such as her difficult encounter on a hike or the challenges faced during her transition), she is supported by her **support system of accepting and loving friends, family, and mentors** (as well as her friend **Melanie**).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D12:1",
+        "D3:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q047_cat1.json"
+  },
+  {
+    "question_id": "conv0_q048_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What types of pottery have Melanie and her kids made?",
+    "gold_answer": "bowls, cup",
+    "our_prediction": "Based on the extracted evidence, here are the types of pottery Melanie and her kids have made:\n\n* **Melanie and her kids together:** They attended a pottery workshop where they all made their own **pots**, with her kids specifically making a **cup**.\n* **Melanie individually:** In her pottery classes, Melanie has made **bowls** (including one with a black and white design, a colorful patterned bowl, and other designed bowls) and a **plate**.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D12:14",
+        "D8:4",
+        "D5:6"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q048_cat1.json"
+  },
+  {
+    "question_id": "conv0_q049_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline and Melanie go to a pride fesetival together?",
+    "gold_answer": "2022",
+    "our_prediction": "Caroline and Melanie attended the Pride festival together in 2022 (mentioned as \"last year\" relative to their conversation on August 17, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D12:15"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q049_cat2.json"
+  },
+  {
+    "question_id": "conv0_q050_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "What would Caroline's political leaning likely be?",
+    "gold_answer": "Liberal",
+    "our_prediction": "Based on Caroline's deep involvement in LGBTQ+ and transgender advocacy, her work with \"Connected LGBTQ Activists\" focused on equality, diversity, and inclusivity, as well as her negative reaction to an encounter with religious conservatives, her political leaning is likely liberal, progressive, or left-leaning.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D12:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q050_cat3.json"
+  },
+  {
+    "question_id": "conv0_q051_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What has Melanie painted?",
+    "gold_answer": "Horse, sunset, sunrise",
+    "our_prediction": "Based on the conversational evidence, Melanie has painted the following:\n\n- **A lake sunrise** (painted the previous year)\n- **Landscapes and still life** (her favorite subjects)\n- **A horse painting**\n- **Nature-inspired paintings** created together with her kids\n- **A sunset-inspired painting**\n- **An abstract painting** featuring peaceful blue streaks to show tranquility",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:8",
+        "D8:6",
+        "D1:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q051_cat1.json"
+  },
+  {
+    "question_id": "conv0_q052_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What are Melanie's pets' names?",
+    "gold_answer": "Oliver, Luna, Bailey",
+    "our_prediction": "Melanie's pets' names are Luna, Oliver, and Bailey.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:4",
+        "D7:18"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q052_cat1.json"
+  },
+  {
+    "question_id": "conv0_q053_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline apply to adoption agencies?",
+    "gold_answer": "The week of 23 August 2023",
+    "our_prediction": "Caroline applied to adoption agencies during the week of August 23, 2023 (mid-to-late August 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q053_cat2.json"
+  },
+  {
+    "question_id": "conv0_q054_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline draw a self-portrait?",
+    "gold_answer": "The week before 23 August 2023",
+    "our_prediction": "Caroline made a self-portrait the week prior to 23 August, 2023 (in mid-August 2023, around the week of 13–19 August, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q054_cat2.json"
+  },
+  {
+    "question_id": "conv0_q055_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What subject have Caroline and Melanie both painted?",
+    "gold_answer": "Sunsets",
+    "our_prediction": "Both Caroline and Melanie have painted a sunset.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:5",
+        "D8:6"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q055_cat1.json"
+  },
+  {
+    "question_id": "conv0_q056_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What symbols are important to Caroline?",
+    "gold_answer": "Rainbow flag, transgender symbol",
+    "our_prediction": "Based on the conversational evidence, the symbols that are important to Caroline and what they represent to her include:\n\n* **The rainbow flag mural:** Reflects the courage and strength of the trans community.\n* **The eagle:** Symbolizes freedom and pride, representing her own resilience and that of others.\n* **A stained glass window she made:** Serves as a symbol of togetherness to celebrate differences, bring people closer, and remind that everyone holds the key to discovering their true potential.\n* **Her grandmother's necklace (from Sweden):** Stands for love, faith, and strength, and reminds her of her roots and family support.\n* **Red and blue colors / mixing colors in her painting:** Red and blue represent the binary gender system, while mixing colors symbolizes smashing that rigid thinking.\n* **A drawing she made:** Stands for freedom and being real, serving as a reminder to stay true to herself and embrace her womanhood.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:15",
+        "D4:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q056_cat1.json"
+  },
+  {
+    "question_id": "conv0_q057_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline encounter people on a hike and have a negative experience?",
+    "gold_answer": "The week before 25 August 2023",
+    "our_prediction": "Caroline encountered people on a hike and had a negative experience around mid-August 2023 (reported as \"recently\" on August 17, 2023, and referred to on August 25, 2023, as having occurred \"last week\").",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q057_cat2.json"
+  },
+  {
+    "question_id": "conv0_q058_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie make a plate in pottery class?",
+    "gold_answer": "24 August 2023",
+    "our_prediction": "Melanie made the plate in pottery class the day before 25 August, 2023, which was 24 August, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q058_cat2.json"
+  },
+  {
+    "question_id": "conv0_q060_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What instruments does Melanie play?",
+    "gold_answer": "clarinet and violin",
+    "our_prediction": "Based on the conversation history, Melanie plays the violin and the clarinet.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:26",
+        "D2:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q060_cat1.json"
+  },
+  {
+    "question_id": "conv0_q061_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What musical artists/bands has Melanie seen?",
+    "gold_answer": "Summer Sounds, Matt Patterson",
+    "our_prediction": "Melanie has seen Matt Patterson and the band Summer Sounds live.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:16",
+        "D11:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q061_cat1.json"
+  },
+  {
+    "question_id": "conv0_q062_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie go to the park?",
+    "gold_answer": "27 August 2023",
+    "our_prediction": "Melanie went to the park on 27 August, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q062_cat2.json"
+  },
+  {
+    "question_id": "conv0_q063_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When is Caroline's youth center putting on a talent show?",
+    "gold_answer": "September 2023",
+    "our_prediction": "Based on Caroline's statement on August 28, 2023, the youth center is planning to put on the talent show the following month, in September 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q063_cat2.json"
+  },
+  {
+    "question_id": "conv0_q064_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+    "gold_answer": "Yes; it's classical music",
+    "our_prediction": "Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi. She is an expressed fan of classical music (specifically naming composers like Bach and Mozart) and plays classical instruments, including the clarinet and the violin—an instrument featured prominently in Vivaldi's work—to relax, express herself, and refresh her mind.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:28"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q064_cat3.json"
+  },
+  {
+    "question_id": "conv0_q065_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What are some changes Caroline has faced during her transition journey?",
+    "gold_answer": "Changes to her body, losing unsupportive friends",
+    "our_prediction": "Based on the extracted evidence, Caroline has faced several changes during her transition journey:\n\n* **Relationship changes:** Her relationships shifted as a few friends were not able to handle her transition, though close friends continued to support her. As a result, her relationships now feel more genuine, and she is happier being surrounded by those who accept and love her.\n* **Physical changes:** She experienced physical changes in her body, which she explored and navigated through her art.\n* **Internal, emotional, and personal changes:** She underwent personal growth through a long, difficult process, developing self-acceptance and taking pride in embracing her womanhood and authentic self as a trans woman. Additionally, she worked through past mental health struggles with the help of counseling and support groups, which ultimately inspired her to pursue a career in counseling and mental health to support other trans and LGBTQ+ individuals.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:15",
+        "D11:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q065_cat1.json"
+  },
+  {
+    "question_id": "conv0_q067_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline go biking with friends?",
+    "gold_answer": "The weekend before 13 September 2023",
+    "our_prediction": "Caroline went biking with friends over the weekend prior to 13 September 2023, specifically the weekend of 9–10 September 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q067_cat2.json"
+  },
+  {
+    "question_id": "conv0_q068_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "How long has Melanie been practicing art?",
+    "gold_answer": "Since 2016",
+    "our_prediction": "Melanie has been practicing art for seven years.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q068_cat2.json"
+  },
+  {
+    "question_id": "conv0_q069_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "What personality traits might Melanie say Caroline has?",
+    "gold_answer": "Thoughtful, authentic, driven",
+    "our_prediction": "Based on the extracted conversations, Melanie explicitly attributes the following personality traits to Caroline:\n\n- **Courage, bravery, and guts:** Melanie tells Caroline that she has \"guts,\" calls her \"so brave,\" and expresses being in awe of her \"courage.\"\n- **Kindness and a caring heart:** Melanie describes Caroline as \"so kind\" and notes that she has \"such a caring heart.\"\n- **Empathy and understanding:** Melanie notes that Caroline possesses \"empathy and understanding.\"\n- **Strength:** Melanie praises Caroline for her \"strength\" and calls her \"so strong.\"\n- **Inspiring nature:** Melanie highlights Caroline's ability to inspire others, calling her \"inspiring.\"\n- **Passion, dedication, and hard work:** Melanie remarks on Caroline's \"dedication to helping others\" as well as her \"passion and hard work.\"\n- **Maturity:** Melanie recognizes Caroline's \"maturity\" in handling difficult situations.\n- **Thoughtfulness:** Melanie explicitly tells Caroline that she is \"so thoughtful.\"",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:18",
+        "D13:16",
+        "D7:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q069_cat3.json"
+  },
+  {
+    "question_id": "conv0_q070_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What transgender-specific events has Caroline attended?",
+    "gold_answer": "Poetry reading, conference",
+    "our_prediction": "Based on the extracted conversational evidence, Caroline has attended or spoken at the following transgender-specific events:\n\n1. **A school event** (in early June 2023), where she spoke about her transgender journey and encouraged students to get involved in the LGBTQ community.\n2. **A transgender/LGBTQ conference** (on 10 July, 2023), where she connected with people who had gone through similar journeys and discussed fighting for trans rights.\n3. **A transgender poetry reading** (in early October 2023), where transgender individuals shared their stories through poetry.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:19",
+        "D15:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q070_cat1.json"
+  },
+  {
+    "question_id": "conv0_q071_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What book did Melanie read from Caroline's suggestion?",
+    "gold_answer": "\"Becoming Nicole\"",
+    "our_prediction": "Based on Caroline's earlier recommendation, the book Melanie read was *Becoming Nicole* by Amy Ellis Nutt.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:11",
+        "D17:10"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q071_cat1.json"
+  },
+  {
+    "question_id": "conv0_q072_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie's friend adopt a child?",
+    "gold_answer": "2022",
+    "our_prediction": "Based on the conversation from October 13, 2023, Melanie mentioned that her friend adopted a child \"last year,\" meaning the adoption took place in 2022.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q072_cat2.json"
+  },
+  {
+    "question_id": "conv0_q073_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie get hurt?",
+    "gold_answer": "September 2023",
+    "our_prediction": "Melanie got hurt in September 2023 (mentioned as \"last month\" relative to October 13, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q073_cat2.json"
+  },
+  {
+    "question_id": "conv0_q074_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie's family go on a roadtrip?",
+    "gold_answer": "The weekend before 20 October 2023",
+    "our_prediction": "Melanie's family went on the road trip the weekend prior to 20 October, 2023, specifically the weekend of 14–15 October, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q074_cat2.json"
+  },
+  {
+    "question_id": "conv0_q075_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "How many children does Melanie have?",
+    "gold_answer": "3",
+    "our_prediction": "Based on the chat history, Melanie has at least **3 children** (in Session 4, she specifically mentions *\"The 2 younger kids love nature,\"* and in Session 18, she discusses her son getting into an accident and reassuring her other kids that *\"their brother would be OK\"*).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:1",
+        "D18:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q075_cat1.json"
+  },
+  {
+    "question_id": "conv0_q078_cat1",
+    "category": 1,
+    "category_name": "multi-hop",
+    "question": "What items has Melanie bought?",
+    "gold_answer": "Figurines, shoes",
+    "our_prediction": "Based on the conversation history, Melanie has bought:\n\n* **Purple running shoes** (for running/exercise)\n* **Figurines** (which remind her of family love)",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D19:2",
+        "D7:18"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q078_cat1.json"
+  },
+  {
+    "question_id": "conv0_q079_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Caroline pass the adoption interview?",
+    "gold_answer": "The Friday before 22 October 2023",
+    "our_prediction": "Caroline passed the adoption agency interviews on Friday, 20 October, 2023.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D19:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q079_cat2.json"
+  },
+  {
+    "question_id": "conv0_q080_cat2",
+    "category": 2,
+    "category_name": "temporal",
+    "question": "When did Melanie buy the figurines?",
+    "gold_answer": "21 October 2023",
+    "our_prediction": "Melanie bought the figurines on 21 October, 2023 (the day before 22 October, 2023).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D19:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q080_cat2.json"
+  },
+  {
+    "question_id": "conv0_q081_cat3",
+    "category": 3,
+    "category_name": "open-domain",
+    "question": "Would Caroline want to move back to her home country soon?",
+    "gold_answer": "No; she's in the process of adopting children.",
+    "our_prediction": "Based on the chat history, **no**, Caroline does not show any intention or desire to move back to her home country (Sweden) anytime soon. \n\nShe has built a strong support network of friends and mentors over the four years since moving, is actively involved in her local LGBTQ+ community, and is currently in the middle of the adoption process to start a family.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D19:1",
+        "D19:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q081_cat3.json"
+  },
+  {
+    "question_id": "conv0_q082_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did the charity race raise awareness for?",
+    "gold_answer": "mental health",
+    "our_prediction": "The charity race raised awareness for mental health.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q082_cat4.json"
+  },
+  {
+    "question_id": "conv0_q083_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Melanie realize after the charity race?",
+    "gold_answer": "self-care is important",
+    "our_prediction": "Melanie realized that self-care is really important and that looking after herself enables her to better look after her family.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "WRONG",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q083_cat4.json"
+  },
+  {
+    "question_id": "conv0_q084_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How does Melanie prioritize self-care?",
+    "gold_answer": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+    "our_prediction": "Melanie prioritizes self-care by carving out \"me-time\" each day to engage in activities such as running, reading, or playing her violin. She does this because these activities refresh her and help her stay present to look after her family.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q084_cat4.json"
+  },
+  {
+    "question_id": "conv0_q086_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What type of individuals does the adoption agency Caroline is considering support?",
+    "gold_answer": "LGBTQ+ individuals",
+    "our_prediction": "The adoption agency Caroline is considering supports LGBTQ+ individuals/folks.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q086_cat4.json"
+  },
+  {
+    "question_id": "conv0_q087_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Why did Caroline choose the adoption agency?",
+    "gold_answer": "because of their inclusivity and support for LGBTQ+ individuals",
+    "our_prediction": "Caroline chose the adoption agency because they help LGBTQ+ folks with adoption, and their inclusivity and support really spoke to her.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q087_cat4.json"
+  },
+  {
+    "question_id": "conv0_q088_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What is Caroline excited about in the adoption process?",
+    "gold_answer": "creating a family for kids who need one",
+    "our_prediction": "Caroline is thrilled to make a family for kids who need one and is up for the challenge, even though it will be tough as a single parent.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q088_cat4.json"
+  },
+  {
+    "question_id": "conv0_q089_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What does Melanie think about Caroline's decision to adopt?",
+    "gold_answer": "she thinks Caroline is doing something amazing and will be an awesome mom",
+    "our_prediction": "Melanie is completely supportive, encouraging, and enthusiastic about Caroline's decision to adopt.\n\nHer specific sentiments include:\n- Believing Caroline will be an awesome mom with a caring heart who will provide the kids with all the love, stability, and support they need.\n- Expressing that Caroline's future kids and family will be lucky to have her and will be well-supported and happy.\n- Viewing giving a home to kids in need as a loving way to build a family, which even inspired Melanie to consider adopting herself.\n- Calling the adoption an awesome and amazing journey, celebrating Caroline's progress, and expressing pride in her taking those steps.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D2:15"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q089_cat4.json"
+  },
+  {
+    "question_id": "conv0_q090_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How long have Mel and her husband been married?",
+    "gold_answer": "Mel and her husband have been married for 5 years.",
+    "our_prediction": "Mel and her husband have been married for 5 years.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D3:16"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q090_cat4.json"
+  },
+  {
+    "question_id": "conv0_q091_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What does Caroline's necklace symbolize?",
+    "gold_answer": "love, faith, and strength",
+    "our_prediction": "Caroline's necklace symbolizes love, faith, and strength. It also serves as a reminder of her roots and the love and support she receives from her family.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q091_cat4.json"
+  },
+  {
+    "question_id": "conv0_q092_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What country is Caroline's grandma from?",
+    "gold_answer": "Sweden",
+    "our_prediction": "Caroline's grandma is from Sweden.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q092_cat4.json"
+  },
+  {
+    "question_id": "conv0_q093_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What was grandma's gift to Caroline?",
+    "gold_answer": "necklace",
+    "our_prediction": "Grandma's gift to Caroline was a necklace.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q093_cat4.json"
+  },
+  {
+    "question_id": "conv0_q094_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What is Melanie's hand-painted bowl a reminder of?",
+    "gold_answer": "art and self-expression",
+    "our_prediction": "Based on the retrieved chat history, there is no mention of Melanie having a hand-painted bowl; the hand-painted bowl mentioned belongs to Caroline, which reminds her of art and self-expression.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q094_cat4.json"
+  },
+  {
+    "question_id": "conv0_q095_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Melanie and her family do while camping?",
+    "gold_answer": "explored nature, roasted marshmallows, and went on a hike",
+    "our_prediction": "While camping, Melanie and her family: \n\n- Roasted marshmallows around the campfire\n- Told and shared stories around the campfire\n- Went hiking and explored the forest and mountains\n- Watched the Perseid meteor shower, looked at the clear starry sky, and made wishes",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q095_cat4.json"
+  },
+  {
+    "question_id": "conv0_q096_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+    "gold_answer": "working with trans people, helping them accept themselves and supporting their mental health",
+    "our_prediction": "Based on the conversational evidence, Caroline is interested in working with transgender people. Her goals are to help them accept themselves, support their mental health, and provide a safe space for people like her.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q096_cat4.json"
+  },
+  {
+    "question_id": "conv0_q097_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What workshop did Caroline attend recently?",
+    "gold_answer": "LGBTQ+ counseling workshop",
+    "our_prediction": "Caroline recently attended an LGBTQ+ counseling workshop, which focused on discussing different therapeutic methods and how to best work with and support transgender people.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q097_cat4.json"
+  },
+  {
+    "question_id": "conv0_q098_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What was discussed in the LGBTQ+ counseling workshop?",
+    "gold_answer": "therapeutic methods and how to best work with trans people",
+    "our_prediction": "The LGBTQ+ counseling workshop covered different therapeutic methods and how to best work with trans people.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q098_cat4.json"
+  },
+  {
+    "question_id": "conv0_q099_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What motivated Caroline to pursue counseling?",
+    "gold_answer": "her own journey and the support she received, and how counseling improved her life",
+    "our_prediction": "Based on the conversational evidence, Caroline was motivated to pursue counseling by her own personal journey, her struggles with mental health, and the helpful support, counseling, and support groups she received, which made a huge difference and improved her life. \n\nExperiencing the importance of having a support system inspired her to pay it forward by helping others through similar experiences. She is passionate about assisting others on their journeys—just as she was helped—and providing a safe, inviting, and supportive space for growth, especially for trans individuals working toward accepting themselves.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:15"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q099_cat4.json"
+  },
+  {
+    "question_id": "conv0_q100_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What kind of place does Caroline want to create for people?",
+    "gold_answer": "a safe and inviting place for people to grow",
+    "our_prediction": "Caroline wants to create a safe and inviting place for people to grow through her counseling and mental health work.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D4:15"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q100_cat4.json"
+  },
+  {
+    "question_id": "conv0_q101_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Did Melanie make the black and white bowl in the photo?",
+    "gold_answer": "Yes",
+    "our_prediction": "Yes, Melanie did make the black and white bowl shown in the photo; she confirmed that she made it in her pottery class.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D5:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q101_cat4.json"
+  },
+  {
+    "question_id": "conv0_q102_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What kind of books does Caroline have in her library?",
+    "gold_answer": "kids' books - classics, stories from different cultures, educational books",
+    "our_prediction": "Caroline has lots of kids' books in her library, specifically including classics, stories from different cultures, and educational books.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q102_cat4.json"
+  },
+  {
+    "question_id": "conv0_q103_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What was Melanie's favorite book from her childhood?",
+    "gold_answer": "\"Charlotte's Web\"",
+    "our_prediction": "Melanie's favorite book from her childhood was \"Charlotte's Web.\"",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D6:10"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q103_cat4.json"
+  },
+  {
+    "question_id": "conv0_q104_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What book did Caroline recommend to Melanie?",
+    "gold_answer": "\"Becoming Nicole\"",
+    "our_prediction": "Caroline recommended the book *Becoming Nicole* by Amy Ellis Nutt.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q104_cat4.json"
+  },
+  {
+    "question_id": "conv0_q105_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+    "gold_answer": "Lessons on self-acceptance and finding support",
+    "our_prediction": "Based on the book *\"Becoming Nicole,\"* Caroline took away lessons in self-acceptance and learned how to find support. It also showed her that tough times do not last and that hope and love exist. Additionally, the book made her feel connected and gave her hope for her own path.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q105_cat4.json"
+  },
+  {
+    "question_id": "conv0_q106_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What are the new shoes that Melanie got used for?",
+    "gold_answer": "Running",
+    "our_prediction": "Melanie's new shoes are used for running.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:19"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q106_cat4.json"
+  },
+  {
+    "question_id": "conv0_q107_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What is Melanie's reason for getting into running?",
+    "gold_answer": "To de-stress and clear her mind",
+    "our_prediction": "Melanie got into running to de-stress, which has been great for her headspace and mental health.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:21"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q107_cat4.json"
+  },
+  {
+    "question_id": "conv0_q108_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What does Melanie say running has been great for?",
+    "gold_answer": "Her mental health",
+    "our_prediction": "Based on the provided facts, Melanie says running has been great for her mental health, her headspace, and as a way to destress and clear her mind.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D7:24"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q108_cat4.json"
+  },
+  {
+    "question_id": "conv0_q109_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Mel and her kids make during the pottery workshop?",
+    "gold_answer": "pots",
+    "our_prediction": "During the pottery workshop, Melanie and her kids all made their own pots, and the kids made a cup.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:2"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q109_cat4.json"
+  },
+  {
+    "question_id": "conv0_q110_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What kind of pot did Mel and her kids make with clay?",
+    "gold_answer": "a cup with a dog face on it",
+    "our_prediction": "Mel and her kids made a cup during their pottery workshop.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "WRONG",
+      "correct": false
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q110_cat4.json"
+  },
+  {
+    "question_id": "conv0_q111_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What creative project do Mel and her kids do together besides pottery?",
+    "gold_answer": "painting",
+    "our_prediction": "Besides pottery, Mel and her kids love painting together, specifically nature-inspired paintings.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q111_cat4.json"
+  },
+  {
+    "question_id": "conv0_q113_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Caroline see at the council meeting for adoption?",
+    "gold_answer": "many people wanting to create loving homes for children in need",
+    "our_prediction": "At the council meeting for adoption, Caroline saw so many people who wanted to create loving homes for children in need.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q113_cat4.json"
+  },
+  {
+    "question_id": "conv0_q114_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What do sunflowers represent according to Caroline?",
+    "gold_answer": "warmth and happiness",
+    "our_prediction": "According to Caroline, sunflowers represent warmth and happiness.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:11"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q114_cat4.json"
+  },
+  {
+    "question_id": "conv0_q115_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Why are flowers important to Melanie?",
+    "gold_answer": "They remind her to appreciate the small moments and were a part of her wedding decor",
+    "our_prediction": "Flowers are important to Melanie because they bring her joy and symbolize growth, beauty, and appreciating life's small moments. In addition, flowers were an important part of her wedding decor and always remind her of her wedding day.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D8:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q115_cat4.json"
+  },
+  {
+    "question_id": "conv0_q116_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What inspired Caroline's painting for the art show?",
+    "gold_answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+    "our_prediction": "Caroline was inspired to create the painting after visiting an LGBTQ center, explaining that she wanted to capture everyone's unity and strength.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D9:16"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q116_cat4.json"
+  },
+  {
+    "question_id": "conv0_q117_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How often does Melanie go to the beach with her kids?",
+    "gold_answer": "once or twice a year",
+    "our_prediction": "Melanie goes to the beach with her kids usually only once or twice a year.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:10"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q117_cat4.json"
+  },
+  {
+    "question_id": "conv0_q118_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Melanie and her family see during their camping trip last year?",
+    "gold_answer": "Perseid meteor shower",
+    "our_prediction": "During their camping trip last year, Melanie and her family saw the Perseid meteor shower, watching the clear night sky light up with streaks of light and stars.",
+    "gemini3vote": {
+      "votes": [
+        "WRONG",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:14"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q118_cat4.json"
+  },
+  {
+    "question_id": "conv0_q119_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie feel while watching the meteor shower?",
+    "gold_answer": "in awe of the universe",
+    "our_prediction": "While watching the meteor shower, Melanie felt at one with the universe, describing the experience as feeling like she was part of something huge and awe-inspiring, as well as feeling tiny and in awe of the universe.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D10:18"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q119_cat4.json"
+  },
+  {
+    "question_id": "conv0_q120_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Whose birthday did Melanie celebrate recently?",
+    "gold_answer": "Melanie's daughter",
+    "our_prediction": "Melanie celebrated her daughter's birthday.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D11:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q120_cat4.json"
+  },
+  {
+    "question_id": "conv0_q121_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Who performed at the concert at Melanie's daughter's birthday?",
+    "gold_answer": "Matt Patterson",
+    "our_prediction": "Matt Patterson performed at the concert for Melanie's daughter's birthday.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D11:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q121_cat4.json"
+  },
+  {
+    "question_id": "conv0_q122_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+    "gold_answer": "She wanted to catch the eye and make people smile.",
+    "our_prediction": "Melanie chose to use colors and patterns because:\n\n- She is obsessed with colors and patterns.\n- She wanted to create something that would catch the eye and make people smile.\n- Painting them helps her express her feelings, be creative, and put a part of herself into each stroke.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D12:6"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q122_cat4.json"
+  },
+  {
+    "question_id": "conv0_q123_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What pet does Caroline have?",
+    "gold_answer": "guinea pig",
+    "our_prediction": "Caroline has a guinea pig named Oscar.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:3"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q123_cat4.json"
+  },
+  {
+    "question_id": "conv0_q124_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What pets does Melanie have?",
+    "gold_answer": "Two cats and a dog",
+    "our_prediction": "Melanie has a dog and two cats. Her pets are:\n\n* **Oliver** (dog)\n* **Luna** (cat)\n* **Bailey** (cat)",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:4"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q124_cat4.json"
+  },
+  {
+    "question_id": "conv0_q125_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Where did Oliver hide his bone once?",
+    "gold_answer": "In Melanie's slipper",
+    "our_prediction": "Oliver hid his bone in Melanie's slipper.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:6"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q125_cat4.json"
+  },
+  {
+    "question_id": "conv0_q126_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What activity did Caroline used to do with her dad?",
+    "gold_answer": "Horseback riding",
+    "our_prediction": "Caroline used to go horseback riding with her dad when she was a kid.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D13:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q126_cat4.json"
+  },
+  {
+    "question_id": "conv0_q127_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Caroline make for a local church?",
+    "gold_answer": "a stained glass window",
+    "our_prediction": "Caroline made a stained glass window for a local church.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:17"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q127_cat4.json"
+  },
+  {
+    "question_id": "conv0_q128_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What did Caroline find in her neighborhood during her walk?",
+    "gold_answer": "a rainbow sidewalk",
+    "our_prediction": "During her walk in her neighborhood, Caroline found a rainbow sidewalk painted for Pride Month.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D14:23"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q128_cat4.json"
+  },
+  {
+    "question_id": "conv0_q129_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Which song motivates Caroline to be courageous?",
+    "gold_answer": "Brave by Sara Bareilles",
+    "our_prediction": "The song that motivates Caroline to be courageous is \"Brave\" by Sara Bareilles.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:23"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q129_cat4.json"
+  },
+  {
+    "question_id": "conv0_q130_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Which  classical musicians does Melanie enjoy listening to?",
+    "gold_answer": "Bach and Mozart",
+    "our_prediction": "Melanie enjoys listening to classical musicians Bach and Mozart.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:28"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q130_cat4.json"
+  },
+  {
+    "question_id": "conv0_q131_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "Who is Melanie a fan of in terms of modern music?",
+    "gold_answer": "Ed Sheeran",
+    "our_prediction": "In terms of modern music, Melanie is a fan of Ed Sheeran, specifically his song \"Perfect.\"",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "WRONG",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 2,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D15:28"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q131_cat4.json"
+  },
+  {
+    "question_id": "conv0_q132_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How long has Melanie been creating art?",
+    "gold_answer": "7 years",
+    "our_prediction": "Melanie has been into and creating art for seven years, noting that painting and pottery are her real muses.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D16:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q132_cat4.json"
+  },
+  {
+    "question_id": "conv0_q134_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What advice does Caroline give for getting started with adoption?",
+    "gold_answer": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+    "our_prediction": "Based on the conversational evidence, Caroline gives the following advice for getting started with adoption:\n\n- **Do research and find an adoption agency or lawyer:** They will help navigate the process and provide all the necessary information.\n- **Gather necessary documents:** Start collecting required paperwork, such as references, financial information, and medical checks.\n- **Prepare emotionally:** Be emotionally prepared, as the wait can be hard (though she notes it is all worth it in the end).",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q134_cat4.json"
+  },
+  {
+    "question_id": "conv0_q135_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What setback did Melanie face in October 2023?",
+    "gold_answer": "She got hurt and had to take a break from pottery.",
+    "our_prediction": "In October 2023, Melanie shared that she faced a setback where she got hurt and had to take a break from pottery.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:8"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q135_cat4.json"
+  },
+  {
+    "question_id": "conv0_q136_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What does Melanie do to keep herself busy during her pottery break?",
+    "gold_answer": "Read a book and paint.",
+    "our_prediction": "To keep herself busy during her pottery break, Melanie has been reading the book Caroline recommended and painting.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:10"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q136_cat4.json"
+  },
+  {
+    "question_id": "conv0_q137_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+    "gold_answer": "A painting inspired by sunsets with a pink sky.",
+    "our_prediction": "On October 13, 2023, Melanie showed Caroline two paintings:\n\n1. A sunset-inspired painting she had finished the previous week, featuring colors that made her feel calm.\n2. An abstract painting featuring vibrant colors and peaceful blue streaks designed to convey tranquility and serenity.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:12"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q137_cat4.json"
+  },
+  {
+    "question_id": "conv0_q139_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What was the poetry reading that Caroline attended about?",
+    "gold_answer": "It was a transgender poetry reading where transgender people shared their stories.",
+    "our_prediction": "The event Caroline attended was a transgender poetry reading where transgender people shared their stories through poetry and celebrated their identities.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:18"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q139_cat4.json"
+  },
+  {
+    "question_id": "conv0_q141_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What does Caroline's drawing symbolize for her?",
+    "gold_answer": "Freedom and being true to herself.",
+    "our_prediction": "For Caroline, the drawing symbolizes freedom and being real. It also serves as a nudge for her to always stay true to herself and embrace her womanhood.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:23"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q141_cat4.json"
+  },
+  {
+    "question_id": "conv0_q142_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "gold_answer": "An ongoing adventure of learning and growing.",
+    "our_prediction": "Based on the conversational evidence, Melanie and Caroline describe their journey through life together through the following perspectives:\n\n- **Caroline's description:** Caroline describes being themselves as \"an ongoing adventure of learning and growing.\"\n- **Melanie's description:** Melanie describes life as being \"about learning and exploring,\" expressing that she is glad they can be on this trip together.\n- **Shared perspective:** They share a view of journeying through life by supporting, motivating, and helping each other make a real impact, while spreading love, understanding, and tackling life's challenges together.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D17:25"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q142_cat4.json"
+  },
+  {
+    "question_id": "conv0_q143_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What happened to Melanie's son on their road trip?",
+    "gold_answer": "He got into an accident",
+    "our_prediction": "During their road trip, Melanie's son was involved in an accident. Although it was a scary and freaked-out experience for the family, he was fortunately okay afterwards.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:1"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q143_cat4.json"
+  },
+  {
+    "question_id": "conv0_q145_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie feel about her family after the accident?",
+    "gold_answer": "They are important and mean the world to her",
+    "our_prediction": "The accident reminded Melanie that life is precious and to cherish her family. Following the accident, she realized how much she needs them, stated that they mean the world to her, and felt very thankful to have them. She also viewed them as her rock, biggest motivation, and support who give her the strength to keep going and make hard times easier.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q145_cat4.json"
+  },
+  {
+    "question_id": "conv0_q146_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie's children handle the accident?",
+    "gold_answer": "They were scared but resilient",
+    "our_prediction": "Based on the conversational evidence, the children were scared, but Melanie and her partner reassured them and explained that their brother would be OK. Melanie also noted that they are tough kids.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:7"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q146_cat4.json"
+  },
+  {
+    "question_id": "conv0_q147_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie feel after the accident?",
+    "gold_answer": "Grateful and thankful for her family",
+    "our_prediction": "Based on the provided facts, Melanie felt really scared and freaked out during and after the accident. However, she also felt lucky, relieved, and thankful that her son was okay and that the ordeal was over. The experience caused her to reflect deeply on how precious life is, how much she cherishes and needs her family, and how thankful she is to have them.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q147_cat4.json"
+  },
+  {
+    "question_id": "conv0_q148_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+    "gold_answer": "She was happy and thankful",
+    "our_prediction": "Melanie expressed gratitude and relief, stating, \"Thankfully, they enjoyed the Grand Canyon a lot!\"",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:5"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q148_cat4.json"
+  },
+  {
+    "question_id": "conv0_q149_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "What do Melanie's family give her?",
+    "gold_answer": "Strength and motivation",
+    "our_prediction": "Based on the extracted facts, Melanie's family gives her love, motivation and support, and the strength to keep going.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:9"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q149_cat4.json"
+  },
+  {
+    "question_id": "conv0_q150_cat4",
+    "category": 4,
+    "category_name": "single-hop",
+    "question": "How did Melanie feel about her family supporting her?",
+    "gold_answer": "She appreciated them a lot",
+    "our_prediction": "Melanie felt very positive and grateful about her family supporting her:\n\n- She felt **lucky** to have her husband and kids, noting that they give her love.\n- She felt **grateful and appreciative**, stating that she appreciates them a lot.\n- She felt **motivated**, sharing that her family keeps her motivated and is her biggest motivation and support.\n- She felt **comforted**, noting that their presence helps a lot, their love and support helped her through tough times, and having them around makes hard times easier.",
+    "gemini3vote": {
+      "votes": [
+        "CORRECT",
+        "CORRECT",
+        "CORRECT"
+      ],
+      "seeds": [
+        7,
+        13,
+        42
+      ],
+      "n_correct_votes": 3,
+      "majority_label": "CORRECT",
+      "correct": true
+    },
+    "gpt4o_verdict": {
+      "label": "CORRECT",
+      "correct": true
+    },
+    "failure_label": null,
+    "evidence_coverage": {
+      "evidence_dia_ids": [
+        "D18:13"
+      ],
+      "stored": true,
+      "retrieved_in_context": true
+    },
+    "trace": "../traces/conv0_q150_cat4.json"
+  }
+]
