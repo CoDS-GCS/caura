@@ -1,0 +1,505 @@
+{
+ "store": "LongMemEval 60q",
+ "agents": [
+  "lmeo-09d032c9",
+  "lmeo-0a995998",
+  "lmeo-10d9b85a",
+  "lmeo-1c0ddc50",
+  "lmeo-35a27287",
+  "lmeo-71017277",
+  "lmeo-7405e8b1",
+  "lmeo-195a1a1b",
+  "lmeo-778164c6"
+ ],
+ "live_db": "caura",
+ "dump_db": "caura_dump_audit",
+ "tables": {
+  "agent_activity_digests": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "agent_sessions": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "agent_tombstones": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "agents": {
+   "scope": "AGENT",
+   "live_rows": 9,
+   "dump_rows": 9
+  },
+  "alembic_version": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1,
+   "dump_rows_wholedb": 1
+  },
+  "analysis_reports": {
+   "scope": "FLEET",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "audit_chain_head": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1,
+   "dump_rows_wholedb": 1
+  },
+  "audit_log": {
+   "scope": "AGENT",
+   "live_rows": 559,
+   "dump_rows": 0
+  },
+  "background_model_budgets": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1,
+   "dump_rows_wholedb": 1
+  },
+  "background_model_reservations": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1128,
+   "dump_rows_wholedb": 436
+  },
+  "background_model_work": {
+   "scope": "MEMID",
+   "live_rows": 0,
+   "dump_rows": 3226
+  },
+  "background_task_log": {
+   "scope": "MEMID",
+   "live_rows": 1735,
+   "dump_rows": 147
+  },
+  "baton_recipient": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "capability_usage": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 359,
+   "dump_rows_wholedb": 99
+  },
+  "dedup_reviews": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "documents": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "entities": {
+   "scope": "FLEET",
+   "live_rows": 2414,
+   "dump_rows": 0
+  },
+  "fleet_commands": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "fleet_nodes": {
+   "scope": "FLEET",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "forge_rejected_fingerprints": {
+   "scope": "FLEET",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "idempotency_responses": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "keystone_fetches": {
+   "scope": "FLEET",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "keystone_versions": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "lifecycle_audit": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 77,
+   "dump_rows_wholedb": 0
+  },
+  "llm_usage_minutes": {
+   "scope": "AGENT",
+   "live_rows": 4009,
+   "dump_rows": 338
+  },
+  "memories": {
+   "scope": "AGENT",
+   "live_rows": 7888,
+   "dump_rows": 7888
+  },
+  "memory_conflicts": {
+   "scope": "FLEET",
+   "live_rows": 21,
+   "dump_rows": 0
+  },
+  "memory_correction": {
+   "scope": "MEMID",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "memory_correction_recipient": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "memory_derivations": {
+   "scope": "MEMID",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "memory_entity_links": {
+   "scope": "MEMID",
+   "live_rows": 3193,
+   "dump_rows": 0
+  },
+  "memory_exposure": {
+   "scope": "AGENT",
+   "live_rows": 1356,
+   "dump_rows": 0
+  },
+  "memory_origins": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "memory_projections": {
+   "scope": "MEMID",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "memory_reuse": {
+   "scope": "MEMID",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "organization_settings": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "organization_settings_audit": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "projection_models": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "recall_candidate": {
+   "scope": "REVID",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "recall_event": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "relation_evidence": {
+   "scope": "RELID",
+   "live_rows": 1556,
+   "dump_rows": 0
+  },
+  "relations": {
+   "scope": "FLEET",
+   "live_rows": 1513,
+   "dump_rows": 0
+  },
+  "session_traces": {
+   "scope": "AGENT",
+   "live_rows": 0,
+   "dump_rows": 0
+  },
+  "tenant_suppression": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0,
+   "dump_rows_wholedb": 0
+  },
+  "tenant_usage_counters": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 2,
+   "dump_rows_wholedb": 2
+  },
+  "usage_flush_batches": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 2268,
+   "dump_rows_wholedb": 687
+  },
+  "value_usage_minutes": {
+   "scope": "AGENT",
+   "live_rows": 39,
+   "dump_rows": 0
+  }
+ },
+ "exported_files": {
+  "agents.live.jsonl": 9,
+  "audit_log.live.jsonl": 559,
+  "background_task_log.live.jsonl": 1735,
+  "entities.live.jsonl": 2414,
+  "llm_usage_minutes.live.jsonl": 4009,
+  "memories.live.jsonl": 7888,
+  "memories.dump.jsonl": 7888,
+  "memory_conflicts.live.jsonl": 21,
+  "memory_entity_links.live.jsonl": 3193,
+  "memory_exposure.live.jsonl": 1356,
+  "relation_evidence.live.jsonl": 1556,
+  "relations.live.jsonl": 1513,
+  "value_usage_minutes.live.jsonl": 39
+ },
+ "wholestore_lme": {
+  "agent_activity_digests": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "agent_sessions": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "agent_tombstones": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "agents": {
+   "scope": "AGENT",
+   "live": 62,
+   "dump": 62
+  },
+  "alembic_version": {
+   "scope": "shared/global",
+   "live_wholedb": 1,
+   "dump_wholedb": 1
+  },
+  "analysis_reports": {
+   "scope": "FLEET",
+   "live": 0,
+   "dump": 0
+  },
+  "audit_chain_head": {
+   "scope": "shared/global",
+   "live_wholedb": 1,
+   "dump_wholedb": 1
+  },
+  "audit_log": {
+   "scope": "AGENT",
+   "live": 3343,
+   "dump": 57
+  },
+  "background_model_budgets": {
+   "scope": "shared/global",
+   "live_wholedb": 1,
+   "dump_wholedb": 1
+  },
+  "background_model_reservations": {
+   "scope": "shared/global",
+   "live_wholedb": 1128,
+   "dump_wholedb": 436
+  },
+  "background_model_work": {
+   "scope": "MEMID",
+   "live": 0,
+   "dump": 21481
+  },
+  "background_task_log": {
+   "scope": "MEMID",
+   "live": 12974,
+   "dump": 371
+  },
+  "baton_recipient": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "capability_usage": {
+   "scope": "shared/global",
+   "live_wholedb": 359,
+   "dump_wholedb": 99
+  },
+  "dedup_reviews": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "documents": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "entities": {
+   "scope": "FLEET",
+   "live": 11967,
+   "dump": 226
+  },
+  "fleet_commands": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "fleet_nodes": {
+   "scope": "FLEET",
+   "live": 0,
+   "dump": 0
+  },
+  "forge_rejected_fingerprints": {
+   "scope": "FLEET",
+   "live": 0,
+   "dump": 0
+  },
+  "idempotency_responses": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "keystone_fetches": {
+   "scope": "FLEET",
+   "live": 0,
+   "dump": 0
+  },
+  "keystone_versions": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "lifecycle_audit": {
+   "scope": "shared/global",
+   "live_wholedb": 77,
+   "dump_wholedb": 0
+  },
+  "llm_usage_minutes": {
+   "scope": "AGENT",
+   "live": 28111,
+   "dump": 2228
+  },
+  "memories": {
+   "scope": "AGENT",
+   "live": 57591,
+   "dump": 57591
+  },
+  "memory_conflicts": {
+   "scope": "FLEET",
+   "live": 205,
+   "dump": 2
+  },
+  "memory_correction": {
+   "scope": "MEMID",
+   "live": 0,
+   "dump": 0
+  },
+  "memory_correction_recipient": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "memory_derivations": {
+   "scope": "MEMID",
+   "live": 0,
+   "dump": 0
+  },
+  "memory_entity_links": {
+   "scope": "MEMID",
+   "live": 15252,
+   "dump": 297
+  },
+  "memory_exposure": {
+   "scope": "AGENT",
+   "live": 9317,
+   "dump": 300
+  },
+  "memory_origins": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "memory_projections": {
+   "scope": "MEMID",
+   "live": 0,
+   "dump": 0
+  },
+  "memory_reuse": {
+   "scope": "MEMID",
+   "live": 0,
+   "dump": 0
+  },
+  "organization_settings": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "organization_settings_audit": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "projection_models": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "recall_candidate": {
+   "scope": "REVID",
+   "live": 0,
+   "dump": 0
+  },
+  "recall_event": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "relation_evidence": {
+   "scope": "RELID",
+   "live": 7728,
+   "dump": 119
+  },
+  "relations": {
+   "scope": "FLEET",
+   "live": 7675,
+   "dump": 116
+  },
+  "session_traces": {
+   "scope": "AGENT",
+   "live": 0,
+   "dump": 0
+  },
+  "tenant_suppression": {
+   "scope": "shared/global",
+   "live_wholedb": 0,
+   "dump_wholedb": 0
+  },
+  "tenant_usage_counters": {
+   "scope": "shared/global",
+   "live_wholedb": 2,
+   "dump_wholedb": 2
+  },
+  "usage_flush_batches": {
+   "scope": "shared/global",
+   "live_wholedb": 2268,
+   "dump_wholedb": 687
+  },
+  "value_usage_minutes": {
+   "scope": "AGENT",
+   "live": 618,
+   "dump": 6
+  }
+ }
+}

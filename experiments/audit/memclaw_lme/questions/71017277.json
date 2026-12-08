@@ -1,0 +1,1382 @@
+{
+ "question_id": "71017277",
+ "store": "lme",
+ "question_type": "temporal-reasoning",
+ "question": "I received a piece of jewelry last Saturday from whom?",
+ "question_date": "2023/03/09 (Thu) 15:47",
+ "gold_answer": "my aunt",
+ "our_answer": "The chat history does not mention you receiving a piece of jewelry last Saturday or who gave it to you. (You did mention receiving a crystal chandelier from your aunt on Saturday, March 4, 2023.)",
+ "verdicts": {
+  "gpt-4o": {
+   "correct": false,
+   "reason": "No",
+   "model_resolved": "gpt-4o-2024-08-06"
+  },
+  "gemini-3.5-flash-lite": {
+   "correct": false,
+   "reason": "no"
+  }
+ },
+ "source_turns": [
+  {
+   "dataset_session_id": "answer_0b4a8adc_1",
+   "session_date": "2023/03/04 (Sat) 16:45",
+   "turn_index_header": 1,
+   "role": "user",
+   "text": "I'm looking for some advice on cleaning and maintaining my antique furniture. I recently acquired a beautiful vintage armchair from the 1950s and I want to make sure I'm taking good care of it. By the way, I also got a stunning crystal chandelier from my aunt today, which used to belong to my great-grandmother - it's got intricate etchings and sparkling droplets that catch the light. Do you have any general tips on how to dust and polish these types of pieces?",
+   "stored": true,
+   "memory": {
+    "id": "6f7f5876-7414-419f-981f-29c1e6d6ce7c",
+    "memory_type": "preference",
+    "status": "active",
+    "ts_valid_start": "2023-03-04T16:45:00+00:00",
+    "created_at": "2026-11-25T10:48:33.867375+00:00",
+    "weight": 0.3,
+    "contains_gold": true,
+    "rank": 104,
+    "retrieval_kind": "sibling-expanded (no recorded score)",
+    "in_context": true,
+    "dump_line": 6766,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T10:48:33.867375+00:00",
+     "changed_in_window": null
+    }
+   }
+  }
+ ],
+ "answer_memory_rank": 104,
+ "answer_memory_in_context": true,
+ "coverage": 1.0,
+ "evidence_coverage_recorded": {
+  "gold_turns": 1,
+  "gold_turns_present": 1,
+  "fully_covered": true
+ },
+ "retrieval": {
+  "retrieved_count": 173,
+  "scored_seeds": 9,
+  "note": "harness retrieved list is sibling-grouped; the server score is recorded only for the session-representative seed turns, so list position is NOT a score rank. 'in context?' is the decisive retrieval signal.",
+  "full_list": [
+   {
+    "pos": 0,
+    "score": 0.3638,
+    "memory_type": "task",
+    "title": "Gift ideas for friends' upcoming birthdays",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 1,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Gift ideas for friends' birthdays (affordable trendy clothing)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 2,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Affordable trendy clothing gift ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 3,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User shopped at H&M sale after Black Friday; asks skincare gift ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 4,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion about H&M sale and skincare gift ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 5,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Skincare shopping suggestions (masks, serums, moisturizers)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 6,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User shopped H&M sale after Black Friday with friends",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 7,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User bought skincare at Sephora and asked about fitness tracker",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 8,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User bought Dr. Jart+ skincare set; assistant suggested fitness trackers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 9,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fitness tracker feature guidance (HR, GPS, water resistance, sleep, notification",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 10,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User considering Fitbit Inspire as beginner option",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 11,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice on Fitbit Inspire for beginners",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 12,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fitbit Inspire as a beginner fitness tracker",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 13,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User prefers basic, affordable fitness tracker (Fitbit Inspire)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 14,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for handbag suggestions for mom's birthday",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 15,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Handbag suggestions for mom's birthday",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 16,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Handbag suggestions for mom's birthday",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 17,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Handbag suggestions for mom\u2019s birthday",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 18,
+    "score": 0.3805,
+    "memory_type": "preference",
+    "title": "Ideas for thoughtful twin baby gift",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 19,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant provided twin baby gift ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 20,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Ideas for thoughtful twin baby gifts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 21,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Gift ideas for twins (carriers, meal delivery, books, toys)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 22,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Ideas for thoughtful gifts for twins",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 23,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Baby twins gift ideas and support message",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 24,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Twin-themed gift basket idea with baby books/journals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 25,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Twin-themed gift basket idea with baby books/journals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 26,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Twin-themed gift basket ideas (baby books/journals)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 27,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Twin-themed gift basket: include baby books/journals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 28,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants twin baby book gift with notecards",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 29,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests adding notecards to twin baby book gift",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 30,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Gift idea: twin baby book plus notecards/stationery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 31,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Twin baby book gift add-on: neutral/twin-themed notecards",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 32,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans twin-themed notecards; mentions seeing baby Oliver photos",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 33,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Conversation about twin-themed notecards and baby updates",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 34,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans gift basket for sister-in-law's friend (twins)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 35,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Gift basket presentation question",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 36,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Gift basket wrapping and presentation ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 37,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Gift basket presentation suggestions (tag/card/note)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 38,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Gift basket wrapping and message guidance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 39,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for knitting hat ideas using leftover yarn",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 40,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Knitting project inspiration: matching hat suggestions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 41,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Knitting hat style suggestions (beanies, slouch, cables, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 42,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Knitting project suggestions (brioche, color blocking, lace)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 43,
+    "score": 0.3741,
+    "memory_type": "preference",
+    "title": "User wants a simple textured hat pattern for pastel pink merino yarn",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 44,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Chat about pastel pink merino yarn and simple hat patterns",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 45,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Simple knit hat patterns for pastel pink merino blend",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 46,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Ribbed Hat with Twist knitting pattern description",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 47,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Recommendations for simple hat patterns using lightweight pastel pink yarn",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 48,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for Seed Stitch Hat pattern and needle sizing advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 49,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Seed Stitch Hat beginner pattern (materials, gauge, pattern)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 50,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Seed stitch hat beginner recipe (cast on, stitch pattern, crown decreases)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 51,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Seed stitch hat beginner guidance: needle size & swatching",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 52,
+    "score": null,
+    "memory_type": "task",
+    "title": "Swatch yarn with US 6 and 7 needles to choose fit",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 53,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Knitting swatch with US 6 and 7 needles",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 54,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Knitting swatch guidance for Seed Stitch Hat needle size",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 55,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans yarn swatch with US 6 and 7 needles",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 56,
+    "score": null,
+    "memory_type": "task",
+    "title": "Tips requested for accurate knitting gauge measurement",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 57,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User begins swatching with US 6 and 7 needles",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 58,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Knitting gauge measurement guidance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 59,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Knitting swatch gauge measurement tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 60,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Gauge measurement formulas (SPI/RPI)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 61,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant asks about swatching results with US 6 vs 7 needles",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 62,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User started wearing fitness tracker Feb 15 (Tuesday)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 63,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fitness tracking conversation: step goal workout tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 64,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fitness step-goal workout routine suggestions (2023-02-11)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 65,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Sample step-based walking and workout routine",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 66,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User hit a new 12,345-step personal best",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 67,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User aims for 10,000 steps/day for endurance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 68,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User aims for 10,000 steps/day for endurance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 69,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User aims for 10,000 steps/day for endurance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 70,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User aims for 10,000 steps/day for endurance and fitness",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 71,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discusses aiming for 10,000 steps/day and a 12,345-step PR",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 72,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans to vary walks, try intervals, and use foam roller",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 73,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fitness tips exchanged about walking variety and foam rolling",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 74,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans to add hills/stairs and foam rolling tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 75,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans phone timer intervals; foam roller delivery noted",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 76,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fitness interval guidance and foam roller mention (Feb 11, 2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 77,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans phone timer for short interval walks",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 78,
+    "score": 0.3639,
+    "memory_type": "episode",
+    "title": "User tracks BP with Omron monitor; unsure about walking buddy",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 79,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given on walking alone and monitoring blood pressure",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 80,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discusses walking alone time and blood pressure tracking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 81,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Plan to track blood pressure 3+ times weekly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 82,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User plans to track blood pressure 3+ times weekly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 83,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User plans to track blood pressure 3+ times weekly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 84,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User sought new celebration recipe ideas; sister's birthday cake success",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 85,
+    "score": 0.3485,
+    "memory_type": "preference",
+    "title": "Preference for Madagascar vanilla beans",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 86,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discussed hosting a brunch/afternoon tea gathering",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 87,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Casual gathering food ideas (brunch/afternoon tea)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 88,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User brainstorms brunch/tea drink ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 89,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Substitute caramelized sugar crust for French toast",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 90,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User asks about substituting cr\u00e8me br\u00fbl\u00e9e French toast sugar crust",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 91,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Substitutes for caramelized sugar crust on French toast",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 92,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User requested a brief outline rewrite",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 93,
+    "score": null,
+    "memory_type": "fact",
+    "title": "OperationsInc testimonials from RUAG, PEZ Candy, Hitachi Capital",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 94,
+    "score": 0.3502,
+    "memory_type": "episode",
+    "title": "HR consulting testimonials from Joanne Cordaro and Kelley Hoff",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 95,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Client testimonials about ACA data and HR outsourcing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 96,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Customer testimonials for OpsInc payroll services",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 97,
+    "score": null,
+    "memory_type": "fact",
+    "title": "OperationsInc testimonials from RUAG, PEZ Candy, Hitachi Capital",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 98,
+    "score": null,
+    "memory_type": "episode",
+    "title": "HR consulting testimonials from OperationsInc clients",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 99,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Customer testimonials about ACA/HR outsourcing experience",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 100,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Customer testimonials for OperationsInc payroll services",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 101,
+    "score": null,
+    "memory_type": "episode",
+    "title": "RUAG Inc. President quote on OI diversity and leverage",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 102,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Testimonials praising OI HR resources (RUAG, PEZ Candy, Hitachi Capital, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 103,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Payroll partner testimonials (OceanFirst Bank)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 104,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User asks for antique furniture and crystal chandelier care tips",
+    "is_answer_memory": true
+   },
+   {
+    "pos": 105,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given on cleaning antique furniture and crystal chandelier",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 106,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Antique/vintage armchair cleaning and maintenance tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 107,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Antique armchair care: protect from direct sunlight",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 108,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for antique furniture and chandelier cleaning advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 109,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Antique furniture/chandelier cleaning guidance (vinegar mix, gentle dusting)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 110,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Crystal chandelier care tips: avoid sunlight, regular cleaning",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 111,
+    "score": null,
+    "memory_type": "fact",
+    "title": "General tips for cleaning antique furniture and crystal",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 112,
+    "score": null,
+    "memory_type": "task",
+    "title": "Research resources for antique crystal chandelier history",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 113,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests online resources for antique crystal chandelier research",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 114,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching antique crystal chandeliers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 115,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching antique crystal chandeliers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 116,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Resources for researching antique crystal chandelier makers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 117,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice for researching an antique crystal chandelier",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 118,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for online resources on great-grandmother's estate history",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 119,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests online resources for great-grandmother estate research",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 120,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching a historic estate",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 121,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching a historic mansion",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 122,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching a great-grandmother's estate",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 123,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Guidance for researching great-grandmother's estate history",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 124,
+    "score": null,
+    "memory_type": "task",
+    "title": "Find online resources for local estate sales/antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 125,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for researching estate sales and antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 126,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for estate sales and antique dealer directories",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 127,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for estate sales and antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 128,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for estate sales and antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 129,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice for researching an estate sale and antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 130,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Considering visiting local antique dealers for estate sale info",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 131,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given on visiting local antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 132,
+    "score": null,
+    "memory_type": "task",
+    "title": "Visit local antique dealers to learn about estate sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 133,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Suggestion to check local antique dealers for estate sale info",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 134,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Plan for visiting antique dealers to learn about estate sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 135,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given about visiting local antique dealers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 136,
+    "score": 0.3874,
+    "memory_type": "task",
+    "title": "Visit antique dealers to learn about armchair estate sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 137,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice for visiting antique dealers about armchair estate sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 138,
+    "score": null,
+    "memory_type": "task",
+    "title": "Visit antique dealers to research vintage armchair estate sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 139,
+    "score": null,
+    "memory_type": "task",
+    "title": "Advice request: stain options for refurbished wooden rocking chair",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 140,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice on stain options for primed wooden rocking chair",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 141,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Stain recommendations for wooden rocking chair",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 142,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Stain options for wooden rocking chair refurbishing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 143,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Advice on choosing stain for a wooden rocking chair",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 144,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User prefers Minwax Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 145,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Stain application tips for Minwax Golden Oak",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 146,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for applying Minwax Golden Oak stain evenly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 147,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for applying Minwax Golden Oak stain evenly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 148,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Stain finishing tip: apply topcoat after desired color",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 149,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User preference: Minwax Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 150,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice request: wood choice for coasters with Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 151,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on choosing wood for coasters to match Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 152,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on choosing wood for coasters to match Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 153,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Wood choices for coasters to match Golden Oak stain",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 154,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Advice for choosing wood and finishing matching coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 155,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Question about using leftover wood scraps for coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 156,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice on using leftover wood scraps for coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 157,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Advice on using scrap wood for coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 158,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on using scrap wood for making coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 159,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans to make coasters from leftover wood scraps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 160,
+    "score": 0.3746,
+    "memory_type": "preference",
+    "title": "Question about wire-wrapped jewelry tools for coaster accents",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 161,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice on wire-wrapped accents for coasters",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 162,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Advice on wire-wrapped coaster accents vs wood finish",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 163,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on wire-wrapped vs traditional wood coaster accents",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 164,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about Indian wedding dress codes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 165,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Indian wedding dress codes and their significance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 166,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Indian wedding traditional dress codes and symbolism",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 167,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Question about accessories for traditional wedding attire",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 168,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Accessories paired with traditional Indian wedding attire",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 169,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Accessories paired with traditional Indian wedding attire",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 170,
+    "score": 0.385,
+    "memory_type": "episode",
+    "title": "User asks about symbolism of jewelry in Indian weddings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 171,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Symbolism of common Indian wedding jewelry types",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 172,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Indian wedding jewelry symbolism: armlets (bajuband)",
+    "is_answer_memory": false
+   }
+  ]
+ },
+ "reader_pipeline_trace": {
+  "pipeline": "agentic-v1",
+  "evidence_status": "unsupported",
+  "support_status": "unsupported",
+  "facts": [
+   "On Saturday, March 4, 2023, the user mentioned receiving a crystal chandelier from their aunt that previously belonged to their great-grandmother."
+  ],
+  "initial_answer": "The chat history does not mention you receiving a piece of jewelry last Saturday or who gave it to you. (You did mention receiving a crystal chandelier from your aunt on Saturday, March 4, 2023.)",
+  "inference_answer": "Based on the chat history, you did not mention receiving a piece of jewelry last Saturday (March 4, 2023). \n\nHowever, you did mention receiving a **crystal chandelier** from your **aunt** that day (which originally belonged to your great-grandmother), as well as acquiring a vintage armchair from an estate sale.",
+  "verifier_reason": "Candidate 1 directly fulfills the requirements and only uses the provided facts, whereas Candidate 2 includes details about an armchair not present in the extracted facts.",
+  "stages_run": [
+   "extract",
+   "answer",
+   "direct_fallback",
+   "verify"
+  ]
+ },
+ "context_chars": 101814,
+ "asof_answer_memories": [
+  "6f7f5876=active"
+ ],
+ "pipeline_status": {
+  "gov": [
+   "worked",
+   ""
+  ],
+  "mc": [
+   "worked",
+   ""
+  ],
+  "emb": [
+   "worked",
+   ""
+  ],
+  "dd": [
+   "worked",
+   ""
+  ],
+  "row": [
+   "worked",
+   ""
+  ],
+  "ent": [
+   "worked",
+   ""
+  ],
+  "mnt": [
+   "worked",
+   "answer memory as-of answer: 6f7f5876=active"
+  ],
+  "qemb": [
+   "worked",
+   ""
+  ],
+  "ss": [
+   "worked",
+   ""
+  ],
+  "eb": [
+   "worked",
+   ""
+  ],
+  "ctx": [
+   "worked",
+   ""
+  ],
+  "ext": [
+   "worked",
+   ""
+  ],
+  "ans": [
+   "failed",
+   "answer (stage: answer/infer; extract worked) \u2014 harness agentic-v1"
+  ],
+  "inf": [
+   "failed",
+   "second answer repeated the miss"
+  ],
+  "ver": [
+   "worked",
+   ""
+  ],
+  "jdg": [
+   "worked",
+   "correctly rejected"
+  ]
+ },
+ "pipeline_red": [
+  "ans",
+  "inf"
+ ],
+ "label": "ANSWERED_WRONG",
+ "failed_operation": "answer (stage: answer/infer; extract worked) \u2014 harness agentic-v1",
+ "why": "Coverage 100% and the extract stage correctly named the aunt and resolved 'last Saturday'->2023-03-04; the answer/verify stages then declined to treat a crystal chandelier as 'a piece of jewelry' and returned a premise-denying answer. Not date-resolution or retrieval; an answer-stage refusal both judges rejected.",
+ "note": "",
+ "my_observation": "",
+ "links": {
+  "trace": "../../../runs/lme_caura_default_60q_answer2/traces/71017277.json",
+  "hypotheses": "../../../runs/lme_caura_default_60q_answer2/outputs/hypotheses.jsonl",
+  "failures_md": "../../../results/lme_caura_60q/failures.md",
+  "question_groups": "../../../runs/lme_caura_default_60q_answer2/question_groups",
+  "results": "../../../results/lme_caura_60q/per_question.json",
+  "agent_memories_dump": "../dump/memories.dump.jsonl"
+ }
+}

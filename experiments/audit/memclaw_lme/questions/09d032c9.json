@@ -1,0 +1,1422 @@
+{
+ "question_id": "09d032c9",
+ "store": "lme",
+ "question_type": "single-session-preference",
+ "question": "I've been having trouble with the battery life on my phone lately. Any tips?",
+ "question_date": "2023/05/30 (Tue) 16:42",
+ "gold_answer": "The user would prefer responses that build upon their previous mention of purchasing a portable power bank, such as suggestions on how to optimize its use, like ensuring it's fully charged before use. They might also appreciate tips on utilizing battery-saving features on their phone. The user may not prefer responses that suggest alternative solutions or unrelated advice.",
+ "our_answer": "Here are some practical tips to help extend your phone\u2019s daily battery life and protect its overall battery health:\n\n---\n\n### **Quick Settings Adjustments**\n1. **Lower Screen Brightness & Use Auto-Brightness:** The display is usually the biggest battery drain. Lowering brightness manually or enabling adaptive brightness helps significantly.\n2. **Shorten Screen Timeout:** Set your screen to turn off after 30 seconds or 1 minute of inactivity.\n3. **Turn on Low Power / Battery Saver Mode:** This automatically throttles background processes, reduces refresh rate, and pauses non-essential tasks.\n4. **Use Dark Mode (for OLED/AMOLED screens):** If your phone has an OLED display, dark mode saves considerable energy because black pixels are turned completely off.\n\n---\n\n### **Manage Apps and Background Activity**\n5. **Check Battery Usage Stats:** \n   * Go to **Settings > Battery** to see which specific apps are consuming the most power.\n6. **Restrict Background App Refresh:** Turn off background activity for apps that don\u2019t need to update constantly (social media, games, shopping apps).\n7. **Audit Location Services:** Many apps run GPS continuously in the background. Set location permissions to **\"While Using the App\"** or **\"Never\"** instead of **\"Always\"**.\n8. **Disable Push Notifications for Non-Essential Apps:** Every notification lights up your screen and wakes up the processor.\n\n---\n\n### **Connectivity & Radios**\n9. **Turn Off Unused Connections:** Turn off Wi-Fi, Bluetooth, or Hotspot when you're not using them so your phone stops constantly scanning for devices.\n10. **Use Airplane Mode in Low-Signal Areas:** If you are in an area with poor cellular reception, your phone expends a massive amount of power trying to maintain a signal. Switching to Airplane Mode (or connecting to Wi-Fi Calling) prevents rapid drain.\n\n---\n\n### **Long-Term Battery Health**\n11. **Avoid Extreme Temperatures:** High heat (leaving your phone in a hot car or direct sunlight) degrades lithium-ion batteries rapidly.\n12. **Optimize Charging:**\n   * Enable **Optimized Battery Charging** (iOS) or **Protect Battery** (Android), which limits prolonged periods at 100% charge overnight.\n   * Try to keep the battery level roughly between **20% and 80%** when practical.\n13. **Keep Your OS Updated:** System updates often include bug fixes and power-management optimizations.\n\n---\n\n*Tip on the go:* If your phone's battery health has degraded physically over time, carrying a compact **portable power bank** with you can take the stress out of low-battery situations while you're away from an outlet.",
+ "verdicts": {
+  "gpt-4o": {
+   "correct": false,
+   "reason": "No.",
+   "model_resolved": "gpt-4o-2024-08-06"
+  },
+  "gemini-3.5-flash-lite": {
+   "correct": false,
+   "reason": "No"
+  }
+ },
+ "source_turns": [
+  {
+   "dataset_session_id": "answer_b10dce5e",
+   "session_date": "2023/05/27 (Sat) 05:53",
+   "turn_index_header": 1,
+   "role": "user",
+   "text": "I'm looking for some advice on the best way to organize my tech accessories, like my new portable power bank and wireless charging pad, when I'm traveling.",
+   "stored": true,
+   "memory": {
+    "id": "52370f30-134c-45f0-a8aa-9d35efcdce31",
+    "memory_type": "preference",
+    "status": "active",
+    "ts_valid_start": "2023-05-27T02:54:00+00:00",
+    "created_at": "2026-11-25T09:52:37.85756+00:00",
+    "weight": 0.6,
+    "contains_gold": false,
+    "rank": "NOT RETRIEVED",
+    "retrieval_kind": "NOT RETRIEVED",
+    "in_context": false,
+    "dump_line": 2277,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:52:37.85756+00:00",
+     "changed_in_window": null
+    }
+   }
+  }
+ ],
+ "answer_memory_rank": "NOT RETRIEVED",
+ "answer_memory_in_context": false,
+ "coverage": 1.0,
+ "evidence_coverage_recorded": {
+  "gold_turns": 1,
+  "gold_turns_present": 1,
+  "fully_covered": true
+ },
+ "retrieval": {
+  "retrieved_count": 179,
+  "scored_seeds": 8,
+  "note": "harness retrieved list is sibling-grouped; the server score is recorded only for the session-representative seed turns, so list position is NOT a score rank. 'in context?' is the decisive retrieval signal.",
+  "full_list": [
+   {
+    "pos": 0,
+    "score": null,
+    "memory_type": "fact",
+    "title": null,
+    "is_answer_memory": false
+   },
+   {
+    "pos": 1,
+    "score": null,
+    "memory_type": "fact",
+    "title": null,
+    "is_answer_memory": false
+   },
+   {
+    "pos": 2,
+    "score": null,
+    "memory_type": "fact",
+    "title": null,
+    "is_answer_memory": false
+   },
+   {
+    "pos": 3,
+    "score": null,
+    "memory_type": "fact",
+    "title": null,
+    "is_answer_memory": false
+   },
+   {
+    "pos": 4,
+    "score": null,
+    "memory_type": "fact",
+    "title": null,
+    "is_answer_memory": false
+   },
+   {
+    "pos": 5,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Healthy protein-rich lunch ideas with approximate protein amounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 6,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Healthy protein-rich lunch ideas (protein shakes, quinoa bowls, edamame)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 7,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Quick protein-rich lunch prep tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 8,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal-prep preference: protein-rich lunches on Sundays",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 9,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Meal prep protein recommendations discussion",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 10,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Protein-rich make-ahead lunch ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 11,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Protein-rich make-ahead lunch ideas (eggs, yogurt, soup, wraps)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 12,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Protein-rich lunch prep: falafel batch for up to 5 days",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 13,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal prep tips for protein-rich lunches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 14,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants yoga class/studio recommendations after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 15,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recommendations for yoga classes after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 16,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Recommendations for restarting yoga routine after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 17,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Recommendations for restarting yoga routine after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 18,
+    "score": 0.4125,
+    "memory_type": "task",
+    "title": "Find yoga classes/studios near user after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 19,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for yoga classes/studios during return from vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 20,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Wants yoga classes/studios after vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 21,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga style guidance for returning to exercise",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 22,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants yoga classes/studios during return from vacation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 23,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga style recommendation request for flexibility and recovery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 24,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Yoga style recommendations for flexibility and recovery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 25,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga style recommendations for flexibility and recovery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 26,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Yoga style recommendations for flexibility and recovery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 27,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga guidance for flexibility and recovery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 28,
+    "score": null,
+    "memory_type": "task",
+    "title": "Plan weekly meals with carrots, broccoli, and bell peppers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 29,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Meal recipe ideas with carrots, broccoli, and bell peppers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 30,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Meal planning recipe ideas with carrots, broccoli, bell peppers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 31,
+    "score": null,
+    "memory_type": "task",
+    "title": "Meal ideas using Costco marinara sauce (next two weeks)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 32,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recipe ideas for using Costco marinara sauce",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 33,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recipe ideas using marinara sauce (session 343da33857cd)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 34,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Recipe ideas using marinara sauce",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 35,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recipe ideas to use up Costco marinara sauce",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 36,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Question about using marinara sauce with saut\u00e9ed veggies",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 37,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests marinara pasta with saut\u00e9ed veggies",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 38,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Marinara veggie pasta stir-fry recipe steps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 39,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for meal planning and grocery budgeting apps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 40,
+    "score": null,
+    "memory_type": "episode",
+    "title": "App recommendations for meal planning and budgeting",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 41,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Suggestions for budgeting apps to track grocery expenses",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 42,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Meal planning/budgeting app suggestions: Out of Milk, Grocery IQ",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 43,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Goal to reduce grocery spending from $100/week to $80/week",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 44,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks if reducing grocery budget from $100 to $80/week is realistic",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 45,
+    "score": 0.3954,
+    "memory_type": "plan",
+    "title": "Meal planning tips to reduce grocery spending",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 46,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Budgeting goal: reduce groceries from $100 to $80/week",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 47,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User aims to reduce grocery spending from $100 to $80/week",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 48,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks if $80/week grocery budget is realistic",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 49,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User commits to reducing plastic and grocery spending",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 50,
+    "score": null,
+    "memory_type": "task",
+    "title": "Recommend London attractions for Aug 15 layover",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 51,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Provided London layover attraction recommendations (Aug 15)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 52,
+    "score": null,
+    "memory_type": "fact",
+    "title": "London layover recommendations (British Museum, National Gallery, areas)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 53,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for London layover attractions (Aug 15)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 54,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User moving to Edinburgh for university; asks packing tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 55,
+    "score": null,
+    "memory_type": "episode",
+    "title": "University move to Edinburgh and packing tips discussed",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 56,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Travel packing tips: toiletries, bulky items, cubes, restrictions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 57,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User moving to Edinburgh for university; packing tips shared",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 58,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks what to prioritize packing for Scottish weather",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 59,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Scottish weather packing tips (waterproof, layers, footwear)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 60,
+    "score": 0.4135,
+    "memory_type": "fact",
+    "title": "Packing tips and travel accessories checklist",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 61,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Packing advice conversation for move to Edinburgh",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 62,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice request for viewing a shared flat in Marchmont",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 63,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given on what to look for during a flat viewing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 64,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Viewing checklist for shared flat (photos, appliances, safety)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 65,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice for viewing a shared flat (Marchmont area)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 66,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice given on viewing a shared flat in Marchmont",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 67,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Planning flat viewing questions and flat-warming party (Aug 20 weekend)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 68,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User booked flat viewing in Marchmont and plans questions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 69,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Checklist for hosting a flat party",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 70,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Flat-warming party ideas and planning steps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 71,
+    "score": null,
+    "memory_type": "decision",
+    "title": "Ask Rachel about party ideas; consider shared planning doc",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 72,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Shared doc for collaborative party planning",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 73,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Shared party planning spreadsheet: centralized, collaborative, transparent",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 74,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Flat-warming party planning breakdown and assignments",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 75,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked how drinking water affects the human body",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 76,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Effects of drinking water on the human body",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 77,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Drinking water supports brain function and overall health",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 78,
+    "score": 0.3893,
+    "memory_type": "fact",
+    "title": "Tips to remember to drink more water",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 79,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Water bottle recommendations factors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 80,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice request: organizing travel tech accessories",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 81,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Travel tech accessory organization advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 82,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on organizing travel tech accessories",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 83,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice for organizing tech accessories while traveling",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 84,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Travel tech accessory organization advice (power bank, charging pad)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 85,
+    "score": null,
+    "memory_type": "task",
+    "title": "Find travel cases/pouches for Apple Watch + power bank + charger",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 86,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for travel pouch options for Apple Watch setup",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 87,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Travel cases for Apple Watch + power bank + wireless charger",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 88,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Travel tech cases that fit Apple Watch, power bank, and wireless charger",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 89,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Criteria for travel case/pouch for Apple Watch + power bank + charger",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 90,
+    "score": null,
+    "memory_type": "task",
+    "title": "Compare Bellroy Tech Kit vs Peak Design Tech Pouch",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 91,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Comparison of Bellroy Tech Kit vs Peak Design Tech Pouch",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 92,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Bellroy Tech Kit pros (as listed)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 93,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Pros/cons: Bellroy Tech Kit vs Peak Design Tech Pouch",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 94,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Pros of Peak Design Tech Pouch vs Bellroy Tech Kit",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 95,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Pros/cons: Bellroy Tech Kit vs Peak Design Tech Pouch",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 96,
+    "score": null,
+    "memory_type": "task",
+    "title": "Find cable organizers for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 97,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Cable organizers for Bellroy Tech Kit and Peak Design Tech Pouch",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 98,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Cable organizer recommendations for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 99,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Criteria for choosing cable organizers for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 100,
+    "score": null,
+    "memory_type": "task",
+    "title": "Recommend portable power banks for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 101,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Portable power bank recommendations for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 102,
+    "score": 0.4148,
+    "memory_type": "fact",
+    "title": "Portable power bank recommendations (Anker, Mophie, Jackery, Aukey, Eggtronic)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 103,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Portable power bank recommendation: Anker PowerCore Fusion",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 104,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Criteria for choosing a portable power bank for travel cases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 105,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Considering an LG 4K smart TV purchase",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 106,
+    "score": null,
+    "memory_type": "fact",
+    "title": "General info request about LG 4K smart TV lineup",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 107,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG 4K smart TV lineup overview (OLED C9, NanoCell SM9X/SM8X, UHD UM7X)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 108,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG 4K TV lineup and retailer discount offers (May 27, 2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 109,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG 4K smart TV lineup guidance (OLED vs NanoCell, HDR, webOS)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 110,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about LG 4K smart TV deals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 111,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Asked about LG 4K smart TV features and deals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 112,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about LG 4K smart TV deals (Black Friday, bundles, discounts)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 113,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about LG 4K smart TV setup, UI, voice, and apps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 114,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 series: request for features & performance details",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 115,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 series: picture quality, viewing angles, HDR support",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 116,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 series: contrast, blacks, color gamut, 4K UHD",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 117,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 series: viewing angles and HDR support",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 118,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 series features: processor, AI enhancement, gaming",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 119,
+    "score": null,
+    "memory_type": "fact",
+    "title": "User asks about LG OLED C9 AI image enhancement feature",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 120,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 AI image enhancement overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 121,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 AI image enhancement: scene analysis, object detection, noise & color",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 122,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 AI image enhancement feature: expected improvements",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 123,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 AI image enhancement: expected improvements",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 124,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 audio features request (Dolby Atmos, speakers, enhancements)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 125,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 audio features: Dolby Atmos support",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 126,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 audio: 2.2ch, 40W, down-firing speakers",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 127,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 audio features overview (Dolby Atmos, enhancements)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 128,
+    "score": null,
+    "memory_type": "fact",
+    "title": "LG OLED C9 audio features: Dolby Atmos, DTS:X, Hi-Res, ARC",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 129,
+    "score": 0.4253,
+    "memory_type": "task",
+    "title": "Track grocery spending and budget tips; Walmart run ~$75",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 130,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked to track grocery spending and mentioned a $75 Walmart trip",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 131,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks to track grocery spending and shares a $75 Walmart run",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 132,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Grocery budgeting tips provided (monthly budget, meal planning, list, sales)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 133,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Use cashback apps for grocery savings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 134,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks to track grocery spending; $75 Walmart run mentioned",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 135,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Grocery items purchased (chicken, vegetables, cereal, Diet Coke)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 136,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User grocery trip items and expense tracker update",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 137,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Grocery shopping discussion: cereal, Diet Coke, staples",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 138,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User grocery shopping question about snacks and dietary goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 139,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Snack-buying habit and Diet Coke weakness",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 140,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User snacks every other week; likes Diet Coke; no dietary restrictions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 141,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discusses snack and Diet Coke buying habits; assistant suggests tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 142,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User asks for suggestions to reduce food waste",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 143,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Chat about reducing food waste suggestions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 144,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Suggestions for reducing food waste",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 145,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Suggestions for reducing food waste",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 146,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Chat about reducing food waste tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 147,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Mindful shopping and using up items at home",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 148,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Food waste tips and \u201cUse Me Up\u201d challenge shared",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 149,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Weekly challenge to use up home food before shopping",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 150,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans to buy more cat food this weekend",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 151,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Mini-habits and identity-based habit approach (example + rationale)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 152,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Summary of The One Thing and its key ideas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 153,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion of habit/productivity books: Mini-Habits and The One Thing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 154,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User interested in mini-habits and small wins",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 155,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips on getting started with mini-habits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 156,
+    "score": 0.3784,
+    "memory_type": "fact",
+    "title": "Tips for creating and maintaining mini-habits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 157,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Tips for starting and maintaining mini-habits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 158,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Tips for starting and maintaining mini-habits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 159,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips on starting and maintaining mini-habits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 160,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants mini-habits for daily commute",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 161,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User requests travel agent assistance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 162,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Advice on cheapest four-day trip location",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 163,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Cost comparison advice: Troms\u00f8 vs Abisko National Park",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 164,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Activities in Troms\u00f8 and Abisko beyond Northern Lights",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 165,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks if Abisko National Park is family-friendly",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 166,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Comparison: Troms\u00f8 vs Abisko for families",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 167,
+    "score": null,
+    "memory_type": "decision",
+    "title": "Family-friendly travel advice depends on family needs",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 168,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks reasons to choose one location over another",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 169,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Explained factors for choosing Troms\u00f8 vs Abisko for Northern Lights",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 170,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Comparison factors: Troms\u00f8 vs Abisko for Northern Lights trips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 171,
+    "score": null,
+    "memory_type": "decision",
+    "title": "General guidance on choosing between locations",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 172,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User prefers no alcohol and wants wildlife-focused itineraries",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 173,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Updated Troms\u00f8 itinerary (wildlife-focused, no alcohol)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 174,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Updated alcohol-free Abisko itinerary with wildlife viewing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 175,
+    "score": 0.3907,
+    "memory_type": "task",
+    "title": "Update itinerary for non-drinker with wildlife focus",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 176,
+    "score": null,
+    "memory_type": "task",
+    "title": "Update both itineraries to a 3-day version",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 177,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Revised 3-day Troms\u00f8 itinerary without alcohol",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 178,
+    "score": null,
+    "memory_type": "task",
+    "title": "3-day Kiruna/Abisko itinerary update request",
+    "is_answer_memory": false
+   }
+  ]
+ },
+ "reader_pipeline_trace": {
+  "pipeline": "agentic-v1",
+  "evidence_status": "unsupported",
+  "support_status": "unsupported",
+  "facts": [],
+  "initial_answer": "You have not mentioned any information regarding your phone model, battery life issues, or battery-saving tips in your chat history.",
+  "inference_answer": "Here are some practical tips to help extend your phone\u2019s daily battery life and protect its overall battery health:\n\n---\n\n### **Quick Settings Adjustments**\n1. **Lower Screen Brightness & Use Auto-Brightness:** The display is usually the biggest battery drain. Lowering brightness manually or enabling adaptive brightness helps significantly.\n2. **Shorten Screen Timeout:** Set your screen to turn off after 30 seconds or 1 minute of inactivity.\n3. **Turn on Low Power / Battery Saver Mode:** This automatically throttles background processes, reduces refresh rate, and pauses non-essential tasks.\n4. **Use Dark Mode (for OLED/AMOLED screens):** If your phone has an OLED display, dark mode saves considerable energy because black pixels are turned completely off.\n\n---\n\n### **Manage Apps and Background Activity**\n5. **Check Battery Usage Stats:** \n   * Go to **Settings > Battery** to see which specific apps are consuming the most power.\n6. **Restrict Background App Refresh:** Turn off background activity for apps that don\u2019t need to update constantly (social media, games, shopping apps).\n7. **Audit Location Services:** Many apps run GPS continuously in the background. Set location permissions to **\"While Using the App\"** or **\"Never\"** instead of **\"Always\"**.\n8. **Disable Push Notifications for Non-Essential Apps:** Every notification lights up your screen and wakes up the processor.\n\n---\n\n### **Connectivity & Radios**\n9. **Turn Off Unused Connections:** Turn off Wi-Fi, Bluetooth, or Hotspot when you're not using them so your phone stops constantly scanning for devices.\n10. **Use Airplane Mode in Low-Signal Areas:** If you are in an area with poor cellular reception, your phone expends a massive amount of power trying to maintain a signal. Switching to Airplane Mode (or connecting to Wi-Fi Calling) prevents rapid drain.\n\n---\n\n### **Long-Term Battery Health**\n11. **Avoid Extreme Temperatures:** High heat (leaving your phone in a hot car or direct sunlight) degrades lithium-ion batteries rapidly.\n12. **Optimize Charging:**\n   * Enable **Optimized Battery Charging** (iOS) or **Protect Battery** (Android), which limits prolonged periods at 100% charge overnight.\n   * Try to keep the battery level roughly between **20% and 80%** when practical.\n13. **Keep Your OS Updated:** System updates often include bug fixes and power-management optimizations.\n\n---\n\n*Tip on the go:* If your phone's battery health has degraded physically over time, carrying a compact **portable power bank** with you can take the stress out of low-battery situations while you're away from an outlet.",
+  "verifier_reason": "Fact extractor returned empty; adopted direct context candidate. Verifier note: The chat history contains no facts about the user's phone, battery issues, or preferences. Per the instructions, since the evidence contains nothing about the user bearing on the request, the response must state so rather than relying on external knowledge.",
+  "stages_run": [
+   "extract",
+   "answer",
+   "direct_fallback",
+   "verify"
+  ]
+ },
+ "context_chars": 103370,
+ "asof_answer_memories": [
+  "52370f30=active"
+ ],
+ "pipeline_status": {
+  "gov": [
+   "worked",
+   ""
+  ],
+  "mc": [
+   "worked",
+   ""
+  ],
+  "emb": [
+   "worked",
+   ""
+  ],
+  "dd": [
+   "worked",
+   ""
+  ],
+  "row": [
+   "worked",
+   ""
+  ],
+  "ent": [
+   "worked",
+   ""
+  ],
+  "mnt": [
+   "worked",
+   "answer memory as-of answer: 52370f30=active"
+  ],
+  "qemb": [
+   "worked",
+   ""
+  ],
+  "ss": [
+   "worked",
+   ""
+  ],
+  "eb": [
+   "worked",
+   ""
+  ],
+  "ctx": [
+   "worked",
+   ""
+  ],
+  "ext": [
+   "worked",
+   ""
+  ],
+  "ans": [
+   "failed",
+   "answer (harness agentic-v1) \u2014 reader did not condition on the retrieved preference"
+  ],
+  "inf": [
+   "failed",
+   "second answer repeated the miss"
+  ],
+  "ver": [
+   "worked",
+   ""
+  ],
+  "jdg": [
+   "worked",
+   "correctly rejected"
+  ]
+ },
+ "pipeline_red": [
+  "ans",
+  "inf"
+ ],
+ "label": "ANSWERED_WRONG",
+ "failed_operation": "answer (harness agentic-v1) \u2014 reader did not condition on the retrieved preference",
+ "why": "Coverage 100%: the turn where the user said they bought a portable power bank was in context, but the reader returned generic battery-saving tips instead of building on that purchase as the gold preference asks. Pure answer-stage miss; both judges rejected.",
+ "note": "",
+ "my_observation": "",
+ "links": {
+  "trace": "../../../runs/lme_caura_default_60q_answer2/traces/09d032c9.json",
+  "hypotheses": "../../../runs/lme_caura_default_60q_answer2/outputs/hypotheses.jsonl",
+  "failures_md": "../../../results/lme_caura_60q/failures.md",
+  "question_groups": "../../../runs/lme_caura_default_60q_answer2/question_groups",
+  "results": "../../../results/lme_caura_60q/per_question.json",
+  "agent_memories_dump": "../dump/memories.dump.jsonl"
+ }
+}

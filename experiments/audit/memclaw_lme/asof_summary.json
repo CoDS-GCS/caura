@@ -1,0 +1,33 @@
+{
+ "window": {
+  "start": "2026-11-26 04:17:28+00",
+  "end": "2026-11-26 04:23:18+00",
+  "source": "manifest.json started_utc/ended_utc"
+ },
+ "asof_status_counts": {
+  "active": 52485,
+  "absent_deleted": 2900,
+  "conflicted": 401,
+  "outdated": 31,
+  "CHANGED_IN_WINDOW": 4
+ },
+ "current_status_counts": {
+  "active": 52251,
+  "deleted": 2900,
+  "conflicted": 586,
+  "archived": 48,
+  "outdated": 36
+ },
+ "changed_status_in_window": 4,
+ "deleted_in_window": 0,
+ "total_status_changes_after_window_start": 407,
+ "store_frozen_claim_holds": false,
+ "entity_graph_at_answer": {
+  "entities_created_before_end": 6725,
+  "entities_live": 11760,
+  "relations_live_no_ts": 7568,
+  "links_live_no_ts": 14977,
+  "note": "relations and memory_entity_links carry no created_at; only entities can be time-filtered. The entity boost at answer time used the graph built by the 02:00 nightly entity-link pass plus write-time extraction up to 04:23."
+ },
+ "method": "as-of from created_at/status_changed_at/deleted_at; pre-window state before a post-window change assumed active."
+}

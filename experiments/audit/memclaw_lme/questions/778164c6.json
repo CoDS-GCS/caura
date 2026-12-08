@@ -1,0 +1,1538 @@
+{
+ "question_id": "778164c6",
+ "store": "lme",
+ "question_type": "single-session-assistant",
+ "question": "I was looking back at our previous conversation about Caribbean dishes and I was wondering, what was the name of that Jamaican dish you recommended I try with snapper that has fruit in it?",
+ "question_date": "2023/05/30 (Tue) 20:36",
+ "gold_answer": "Grilled Snapper with Mango Salsa",
+ "our_answer": "No Jamaican dish featuring snapper and fruit was recommended in our conversation. What was actually discussed was Escovitch Fish (a Jamaican fried snapper dish recommended for you to try first), Grilled Snapper with Mango Salsa (a Caribbean snapper dish featuring fruit), and Ackee and Saltfish (Jamaica's national dish made with fruit and salted codfish).",
+ "verdicts": {
+  "gpt-4o": {
+   "correct": true,
+   "reason": "Yes.",
+   "model_resolved": "gpt-4o-2024-08-06"
+  },
+  "gemini-3.5-flash-lite": {
+   "correct": false,
+   "reason": "no"
+  }
+ },
+ "source_turns": [
+  {
+   "dataset_session_id": "answer_ultrachat_399000",
+   "session_date": "2023/05/30 (Tue) 15:28",
+   "turn_index_header": 4,
+   "role": "assistant",
+   "text": "There are many popular Caribbean dishes that feature snapper, some of which include:\n\n1. Escovitch Fish - a Jamaican dish where fried snapper is topped with a spicy pickled vegetable sauce.\n2. Fish Curry - a Trinidadian dish that features snapper cooked in a curry sauce with vegetables and aromatics.\n3. Conch & Snapper Stew - a dish from the Bahamas that combines conch and snapper in a tomato-based stew with peppers and onions.\n4. Grilled Snapper with Mango Salsa - a popular dish in many Caribbean countries where grilled snapper is topped with a fruity and spicy salsa.\n5. Fish and Fungi - a dish from the Virgin Islands where snapper is served with a polenta-like dish made from cornmeal.\n\nThese dishes are just a few of the many delicious ways snapper can be cooked and enjoyed in Caribbean cuisine.",
+   "stored": true,
+   "memory": {
+    "id": "925d336f-ac2c-4f68-89aa-9e507d8551c3",
+    "memory_type": "fact",
+    "status": "active",
+    "ts_valid_start": "2023-05-30T01:37:00+00:00",
+    "created_at": "2026-11-25T09:56:06.878766+00:00",
+    "weight": 0.3,
+    "contains_gold": false,
+    "rank": "NOT RETRIEVED",
+    "retrieval_kind": "NOT RETRIEVED",
+    "in_context": false,
+    "dump_line": 2725,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:56:06.878766+00:00",
+     "changed_in_window": null
+    }
+   }
+  }
+ ],
+ "answer_memory_rank": "NOT RETRIEVED",
+ "answer_memory_in_context": false,
+ "coverage": 1.0,
+ "evidence_coverage_recorded": {
+  "gold_turns": 1,
+  "gold_turns_present": 1,
+  "fully_covered": true
+ },
+ "retrieval": {
+  "retrieved_count": 195,
+  "scored_seeds": 9,
+  "note": "harness retrieved list is sibling-grouped; the server score is recorded only for the session-representative seed turns, so list position is NOT a score rank. 'in context?' is the decisive retrieval signal.",
+  "full_list": [
+   {
+    "pos": 0,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 1,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 2,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 3,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 4,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 5,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 6,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 7,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 8,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 9,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 10,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 11,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 12,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 13,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 14,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 15,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 16,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 17,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 18,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 19,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 20,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 21,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 22,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 23,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 24,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 25,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 26,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 27,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 28,
+    "score": 0.3931,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 29,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 30,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 31,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-20T12:23:00+00:00 | context: Session e527291edf3a - happened on 2023-05-20...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 32,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 33,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 34,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 35,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 36,
+    "score": 0.363,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 37,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 38,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 39,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 40,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 41,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 42,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-24T05:18:00+00:00 | context: Session b6a3b55b073f - happened on 2023-05-24...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 43,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 44,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 45,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 46,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 47,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 48,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 49,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 50,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 51,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 52,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 53,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 54,
+    "score": 0.3828,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 55,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 56,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 57,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 58,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 59,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 60,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 61,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 62,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T13:44:00+00:00 | context: Session a300ca4f2165 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 63,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 64,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 65,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 66,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 67,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 68,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 69,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 70,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 71,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 72,
+    "score": null,
+    "memory_type": "decision",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 73,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 74,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 75,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 76,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 77,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 78,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 79,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 80,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 81,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 82,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 83,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 84,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 85,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 86,
+    "score": 0.3801,
+    "memory_type": "decision",
+    "title": "[date: 2023-05-25T23:01:00+00:00 | context: Session 38c10d18d387 - happened on 2023-05-25...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 87,
+    "score": 0.379,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 88,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 89,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 90,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 91,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 92,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 93,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 94,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 95,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 96,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 97,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 98,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 99,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 100,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 101,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 102,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 103,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 104,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 105,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 106,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 107,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 108,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 109,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 110,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 111,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 112,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 113,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 114,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 115,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T11:11:00+00:00 | context: Session 289e79051a18 - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 116,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 117,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 118,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 119,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 120,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 121,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 122,
+    "score": 0.3603,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 123,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 124,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 125,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 126,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 127,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-26T12:13:00+00:00 | context: Session 6d8ac618c4bd - happened on 2023-05-26...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 128,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 129,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 130,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 131,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 132,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 133,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 134,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 135,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 136,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 137,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 138,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 139,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 140,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 141,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 142,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 143,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 144,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 145,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 146,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 147,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 148,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 149,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 150,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 151,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 152,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 153,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 154,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 155,
+    "score": 0.3824,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-27T23:39:00+00:00 | context: Session 13a12d46d5e2 - happened on 2023-05-27...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 156,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 157,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 158,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 159,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 160,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 161,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 162,
+    "score": 0.3713,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 163,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 164,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 165,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 166,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 167,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 168,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 169,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 170,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 171,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 172,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 173,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 174,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 175,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 176,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 177,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 178,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 179,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 180,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 181,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 182,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 183,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 184,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 185,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 186,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 187,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 188,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T11:05:00+00:00 | context: Session dca70243303b - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 189,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 190,
+    "score": 0.5248,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 191,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 192,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 193,
+    "score": null,
+    "memory_type": "preference",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 194,
+    "score": null,
+    "memory_type": "episode",
+    "title": "[date: 2023-05-30T15:28:00+00:00 | context: Session b53b34712277 - happened on 2023-05-30...",
+    "is_answer_memory": false
+   }
+  ]
+ },
+ "reader_pipeline_trace": {
+  "pipeline": "agentic-v1",
+  "evidence_status": "unsupported",
+  "support_status": "unsupported",
+  "facts": [
+   "On 2023-05-30, the assistant listed Caribbean dishes featuring snapper, including Escovitch Fish (a Jamaican dish of fried snapper with pickled vegetable sauce) and Grilled Snapper with Mango Salsa (a dish in many Caribbean countries with fruity salsa).",
+   "When asked which snapper dish to try first, the assistant recommended Escovitch Fish.",
+   "In the same conversation, the assistant listed Ackee and Saltfish as Jamaica's national dish made with the fruit of the ackee tree and salted codfish.",
+   "The assistant never recommended a Jamaican snapper dish that contains fruit."
+  ],
+  "initial_answer": "No Jamaican dish featuring snapper and fruit was recommended in our conversation. What was actually discussed was Escovitch Fish (a Jamaican fried snapper dish recommended for you to try first), Grilled Snapper with Mango Salsa (a Caribbean snapper dish featuring fruit), and Ackee and Saltfish (Jamaica's national dish made with fruit and salted codfish).",
+  "inference_answer": "The dish specifically recommended for you to try first was **Escovitch Fish**, which is a classic Jamaican dish featuring crispy fried snapper. However, it is topped with a spicy, tangy pickled vegetable sauce (typically carrots, onions, bell peppers, and vinegar) rather than fruit. \n\nIf you are thinking of a snapper dish with fruit mentioned in that list, you might be thinking of **Grilled Snapper with Mango Salsa** (popular across various Caribbean countries). \n\n*(Note: Another Jamaican dish mentioned later that specifically features fruit is **Ackee and Saltfish**, made with the fruit of the ackee tree, though it uses salted codfish rather than snapper.)*",
+  "verifier_reason": "Candidate 1 directly satisfies all requirements, correctly stating that no such dish was recommended, and uses only facts strictly established in the context without bringing in ungrounded details.",
+  "stages_run": [
+   "extract",
+   "answer",
+   "direct_fallback",
+   "verify"
+  ]
+ },
+ "context_chars": 99324,
+ "asof_answer_memories": [
+  "925d336f=active"
+ ],
+ "pipeline_status": {
+  "gov": [
+   "worked",
+   ""
+  ],
+  "mc": [
+   "worked",
+   ""
+  ],
+  "emb": [
+   "worked",
+   ""
+  ],
+  "dd": [
+   "worked",
+   ""
+  ],
+  "row": [
+   "worked",
+   ""
+  ],
+  "ent": [
+   "worked",
+   ""
+  ],
+  "mnt": [
+   "worked",
+   "answer memory as-of answer: 925d336f=active"
+  ],
+  "qemb": [
+   "worked",
+   ""
+  ],
+  "ss": [
+   "worked",
+   ""
+  ],
+  "eb": [
+   "worked",
+   ""
+  ],
+  "ctx": [
+   "worked",
+   ""
+  ],
+  "ext": [
+   "worked",
+   ""
+  ],
+  "ans": [
+   "worked",
+   "answer faithful to evidence/gold-in-meaning"
+  ],
+  "inf": [
+   "worked",
+   ""
+  ],
+  "ver": [
+   "worked",
+   ""
+  ],
+  "jdg": [
+   "failed",
+   "judge (secondary gemini-3.5-flash-lite)"
+  ]
+ },
+ "pipeline_red": [
+  "jdg"
+ ],
+ "label": "JUDGED_WRONG",
+ "failed_operation": "judge (secondary gemini-3.5-flash-lite)",
+ "why": "Coverage 100%; the reader correctly reported that no snapper-and-fruit dish was recommended (it was Escovitch Fish), which gpt-4o accepted and the authors' own answer agreed with. Only gemini-3.5-flash-lite rejected it \u2014 wrong under the secondary judge alone.",
+ "note": "",
+ "my_observation": "",
+ "links": {
+  "trace": "../../../runs/lme_caura_default_60q_answer2/traces/778164c6.json",
+  "hypotheses": "../../../runs/lme_caura_default_60q_answer2/outputs/hypotheses.jsonl",
+  "failures_md": "../../../results/lme_caura_60q/failures.md",
+  "question_groups": "../../../runs/lme_caura_default_60q_answer2/question_groups",
+  "results": "../../../results/lme_caura_60q/per_question.json",
+  "agent_memories_dump": "../dump/memories.dump.jsonl"
+ }
+}

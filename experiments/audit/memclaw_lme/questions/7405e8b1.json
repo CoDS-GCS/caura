@@ -1,0 +1,1421 @@
+{
+ "question_id": "7405e8b1",
+ "store": "lme",
+ "question_type": "multi-session",
+ "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+ "question_date": "2023/05/30 (Tue) 21:33",
+ "gold_answer": "Yes.",
+ "our_answer": "While you mentioned receiving a 40% discount on your first HelloFresh order, the chat history does not specify what discount (or percentage discount) you received on your first UberEats order (only noting a 20% discount on an order the previous week). Consequently, it cannot be determined whether the discount on your first HelloFresh order was higher than the discount on your first UberEats order.",
+ "verdicts": {
+  "gpt-4o": {
+   "correct": false,
+   "reason": "No.",
+   "model_resolved": "gpt-4o-2024-08-06"
+  },
+  "gemini-3.5-flash-lite": {
+   "correct": false,
+   "reason": "no"
+  }
+ },
+ "source_turns": [
+  {
+   "dataset_session_id": "answer_80323f3f_1",
+   "session_date": "2023/05/23 (Tue) 07:40",
+   "turn_index_header": 1,
+   "role": "user",
+   "text": "I'm thinking of trying out meal kit delivery services and was wondering if you have any recommendations or promotions available for popular brands like Blue Apron or Plated. By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!",
+   "stored": true,
+   "memory": {
+    "id": "c8d3caed-5454-4497-9e39-56e617a01445",
+    "memory_type": "task",
+    "status": "active",
+    "ts_valid_start": "2023-05-23T00:23:00+00:00",
+    "created_at": "2026-11-25T09:47:41.51691+00:00",
+    "weight": 0.4,
+    "contains_gold": false,
+    "rank": "NOT RETRIEVED",
+    "retrieval_kind": "NOT RETRIEVED",
+    "in_context": false,
+    "dump_line": 1957,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:47:41.51691+00:00",
+     "changed_in_window": null
+    }
+   }
+  },
+  {
+   "dataset_session_id": "answer_80323f3f_2",
+   "session_date": "2023/05/28 (Sun) 06:20",
+   "turn_index_header": 1,
+   "role": "user",
+   "text": "I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!",
+   "stored": true,
+   "memory": {
+    "id": "36b5434e-9a38-406c-a190-bf57bbf094aa",
+    "memory_type": "episode",
+    "status": "active",
+    "ts_valid_start": "2023-05-28T03:12:00+00:00",
+    "created_at": "2026-11-25T09:52:37.857606+00:00",
+    "weight": 0.1,
+    "contains_gold": false,
+    "rank": "NOT RETRIEVED",
+    "retrieval_kind": "NOT RETRIEVED",
+    "in_context": false,
+    "dump_line": 2323,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:52:37.857606+00:00",
+     "changed_in_window": null
+    }
+   }
+  }
+ ],
+ "answer_memory_rank": "NOT RETRIEVED",
+ "answer_memory_in_context": false,
+ "coverage": 1.0,
+ "evidence_coverage_recorded": {
+  "gold_turns": 2,
+  "gold_turns_present": 2,
+  "fully_covered": true
+ },
+ "retrieval": {
+  "retrieved_count": 174,
+  "scored_seeds": 8,
+  "note": "harness retrieved list is sibling-grouped; the server score is recorded only for the session-representative seed turns, so list position is NOT a score rank. 'in context?' is the decisive retrieval signal.",
+  "full_list": [
+   {
+    "pos": 0,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about legal implications of third-party vendors/contractors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 1,
+    "score": null,
+    "memory_type": "fact",
+    "title": "General legal implications of using third-party vendors/contractors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 2,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Legal implications: confidentiality/security and contractual obligations with ve",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 3,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Example of employer liability for vendor tax wrongdoing",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 4,
+    "score": null,
+    "memory_type": "task",
+    "title": "Tips for managing legal risks with third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 5,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for managing legal risks with third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 6,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for managing legal risk with third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 7,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for managing legal risks with third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 8,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about industry regulations for third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 9,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Industry regulations for third-party vendors (Healthcare/HIPAA)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 10,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Vendor/contractor regulations: GLBA and PCI DSS",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 11,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Industry-specific regulations for third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 12,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Question: eliminating legal risks with third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 13,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Legal risk mitigation for third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 14,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Legal professionals can mitigate third-party vendor risk",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 15,
+    "score": null,
+    "memory_type": "task",
+    "title": "Ask about cases of vendor/contractor liability",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 16,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Examples of business liability for third-party vendor actions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 17,
+    "score": 0.3375,
+    "memory_type": "fact",
+    "title": "Uber 2017 breach via third-party vendor code; $148M settlement",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 18,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for advice on finding reputable regulated vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 19,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Vendor due diligence steps for regulated industries",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 20,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Advice for finding reputable regulated third-party vendors",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 21,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Interest in meal kit delivery recommendations and promotions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 22,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Meal kit promotions for Blue Apron, Plated, and HelloFresh",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 23,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Meal kit promos: Sun Basket, Home Chef, Green Chef codes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 24,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal kit selection guidance (reviews, dietary needs, pricing, cancellation)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 25,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User considering Sun Basket and Home Chef; asks about skipping/canceling",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 26,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Meal kit options: Sun Basket skip/cancel policy and support",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 27,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Home Chef: customer service and skip/cancel policy",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 28,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User considered Sun Basket vs Home Chef and asked about cancellation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 29,
+    "score": 0.5318,
+    "memory_type": "preference",
+    "title": "User asks about promotions for online food delivery",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 30,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Provided coupon deals for Grubhub and UberEats",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 31,
+    "score": null,
+    "memory_type": "fact",
+    "title": "UberEats discounts, referral, promo codes, and Uber Rewards",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 32,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Food delivery promo codes and discount tips (DoorDash/Postmates/Caviar)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 33,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Read promo terms before using coupons",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 34,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Question about prioritizing meal kit variety vs dietary needs",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 35,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion on meal kit priorities: variety vs dietary needs",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 36,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal kit choice: prioritize dietary needs vs recipe variety",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 37,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal kit service selection criteria (variety vs dietary needs)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 38,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User prioritizes low-carb, low-sugar meal services",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 39,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Meal kit recommendation for low-carb/low-sugar diets",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 40,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meal kit suggestion for low-carb/low-sugar preferences",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 41,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User preference: prioritize low-carb/low-sugar meal services",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 42,
+    "score": null,
+    "memory_type": "task",
+    "title": "Review Sun Basket low-carb plan pricing and delivery options",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 43,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Sun Basket low-carb pricing and delivery options",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 44,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Sun Basket pricing, delivery, and promotions overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 45,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks for fuel-efficient car research; mentions new 45-min commute",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 46,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fuel-efficient car research discussion (2023-05-23)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 47,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants fuel-efficient car research",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 48,
+    "score": 0.3564,
+    "memory_type": "preference",
+    "title": "Vehicle preferences: sedan/hatchback, ~$25k, highway fuel economy",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 49,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Vehicle preferences: sedan/hatchback, ~$25k budget, 200\u2013250 mi/week",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 50,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Vehicle preferences: sedan/hatchback, ~$25k budget",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 51,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Vehicle preferences: sedan/hatchback, ~$25k budget",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 52,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about Toyota Corolla Hybrid safety and infotainment",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 53,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Toyota Corolla Hybrid safety and infotainment overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 54,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Toyota Corolla Hybrid safety rating and infotainment details",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 55,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Toyota Corolla Hybrid features and trim levels",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 56,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about Entune 3.0 infotainment UI responsiveness",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 57,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Entune 3.0 infotainment UI and responsiveness (review claims)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 58,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Entune 3.0 infotainment UI responsiveness and features",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 59,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Entune 3.0 UI responsiveness notes (Corolla Hybrid)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 60,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants comfort details for Corolla Hybrid commute",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 61,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Corolla Hybrid interior dimensions and comfort overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 62,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Corolla Hybrid comfort features overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 63,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Corolla Hybrid comfort and noise-reduction features",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 64,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion about Corolla Hybrid interior comfort",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 65,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Interest in Corolla Hybrid driving dynamics for comfort/responsiveness",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 66,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Toyota Corolla Hybrid driving dynamics overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 67,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Corolla Hybrid driving dynamics overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 68,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Corolla Hybrid driving modes and driver-assist features",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 69,
+    "score": null,
+    "memory_type": "fact",
+    "title": "List of FEE components and brief definitions (context: 2023-05-23)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 70,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Definitions of Fresh Earth ecosystem components (FET, FER, FEIV, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 71,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Definitions of FEE components (Market Network, Buying Groups, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 72,
+    "score": null,
+    "memory_type": "task",
+    "title": "Re-list and finalize FEE components for deck reference",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 73,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Fresh Earth Ecosystem components discussed (FEE, stakeholders, expert network)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 74,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fresh Earth ecosystem: FET, FER, FEIV and Fresh Earth Index",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 75,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Definitions of Expert Community, Market Network, Industry Network, B2B Sandbox",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 76,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Stakeholder ecosystem components: Projects, Consumer Movement, Buying Groups",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 77,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fresh Earth Ecosystem tools and purpose",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 78,
+    "score": null,
+    "memory_type": "task",
+    "title": "Draft request for supply chain (FESC) plea content",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 79,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User requested FEE plea content incl. problem, cost, solution, auditing, digital",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 80,
+    "score": 0.3853,
+    "memory_type": "fact",
+    "title": "Fresh Earth (FEE) ecosystem components: FET, FER, FEIV, FESI",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 81,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fresh Earth ecosystem components and marketplace sandbox",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 82,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fresh Earth ecosystem components and digital twin sandbox",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 83,
+    "score": null,
+    "memory_type": "fact",
+    "title": "FESC Fresh Earth Supply Chain ecosystem concept",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 84,
+    "score": null,
+    "memory_type": "task",
+    "title": "Plan volunteer day activities for kids",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 85,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Ideas for kids\u2019 activities and games at a volunteer day",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 86,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Volunteer day activity ideas for kids",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 87,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Volunteer day ideas for kids: sports, dance, yoga, snacks",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 88,
+    "score": null,
+    "memory_type": "task",
+    "title": "Volunteer day ideas for kids at community center",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 89,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User wants community service ideas (food/clothing drives)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 90,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Brainstormed community service ideas (food/clothing drives)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 91,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Brainstormed community service ideas (clothing/food drives)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 92,
+    "score": null,
+    "memory_type": "task",
+    "title": "Brainstorm community service ideas (food/clothing drives)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 93,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Wants tips for successful food drive and sandwich station",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 94,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discussed planning a food drive and sandwich-making station",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 95,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Food drive and sandwich station setup steps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 96,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Food drive sandwich-making station planning tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 97,
+    "score": null,
+    "memory_type": "task",
+    "title": "Plan food drive/sandwich station with permissions, supervision, education, follo",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 98,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Kids age range and expected group size for activity",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 99,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for organizing 20\u201325 kids (ages 8\u201312) for sandwich-making",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 100,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Sandwich-making activity plan for 20\u201325 kids (ages 8\u201312)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 101,
+    "score": 0.3292,
+    "memory_type": "plan",
+    "title": "Kids food drive: agenda and fun elements for sandwich-making",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 102,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Kids make thank-you cards/drawings for sandwiches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 103,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Suggestion: kids make thank-you cards/drawings for sandwiches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 104,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Kids\u2019 thank-you cards/drawings for sandwiches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 105,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Idea: kids make thank-you cards/drawings for sandwiches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 106,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Support for adding thank-you cards to sandwiches",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 107,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant encouraged gratitude cards with sandwiches idea",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 108,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Encouraging reply about event and gratitude cards",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 109,
+    "score": null,
+    "memory_type": "task",
+    "title": "Find UberEats deals/promo codes for this week",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 110,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Helped user with UberEats promo code request",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 111,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for UberEats deals and promo codes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 112,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Tips for saving on UberEats (cashback & promo emails)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 113,
+    "score": null,
+    "memory_type": "preference",
+    "title": "UberEats promo code/deal seeking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 114,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about restaurants/cuisines with more promo codes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 115,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion on restaurant cuisines with more promo codes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 116,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Restaurant types likely to offer more promo codes/discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 117,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Restaurant types likely to offer promo codes/discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 118,
+    "score": null,
+    "memory_type": "fact",
+    "title": "General tips for finding restaurant promo codes/discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 119,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about promotions at downtown Italian place",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 120,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips to find promotions for a new downtown Italian restaurant",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 121,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Steps to find promotions for an Italian restaurant on UberEats",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 122,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Suggestion to check Italian restaurant promotions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 123,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User considers checking promotions and trying veggie lasagna",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 124,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about veggie lasagna and promotions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 125,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice to research veggie lasagna before trying",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 126,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about getting a discount on a specific dish",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 127,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Discounts on UberEats typically apply to entire order",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 128,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Promo codes may target specific dishes or menu categories",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 129,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about discounting delivery fees",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 130,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Delivery fee discounts are less common than food-item discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 131,
+    "score": 0.4442,
+    "memory_type": "fact",
+    "title": "Food delivery discounts may apply to delivery fees",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 132,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips to get discounts on delivery fees",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 133,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks how to link Walgreens Balance Rewards card",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 134,
+    "score": null,
+    "memory_type": "fact",
+    "title": "How to link Walgreens Balance Rewards card in the app",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 135,
+    "score": null,
+    "memory_type": "fact",
+    "title": "How to link Walgreens Balance Rewards card via website",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 136,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Walgreens Balance Rewards: linking loyalty card to app",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 137,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks how to earn points on purchases",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 138,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Balance Rewards: earning points at Walgreens",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 139,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Balance Rewards points multipliers and tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 140,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Loyalty points redemption: 1,000 points = $1, no limits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 141,
+    "score": null,
+    "memory_type": "task",
+    "title": "Ask about weekly sales on household essentials",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 142,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens weekly sales for household essentials (May 29, 2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 143,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens household essentials weekly promotions (May 29, 2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 144,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Question: using Balance Rewards points on sale/coupon items",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 145,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Balance Rewards points can be used on sale items and with digital coupons",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 146,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Using Balance Rewards points with sale items and digital coupons",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 147,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Recommendations for toiletries/household essentials to maximize points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 148,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recommendations for toiletries/household essentials to earn points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 149,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Toiletries/essentials brand suggestions for points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 150,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recommendations for toiletries/household essentials to earn points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 151,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Chat reply about high-point toiletries/household brands",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 152,
+    "score": null,
+    "memory_type": "task",
+    "title": "Learn about Walgreens app features and points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 153,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens app features and points-saving guidance (partial)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 154,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens app features for coupons, points, and savings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 155,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens app: Push notifications feature",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 156,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about Walgreens app features and points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 157,
+    "score": 0.3687,
+    "memory_type": "fact",
+    "title": "Walgreens app features to earn points and save money",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 158,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens app: share rewards and monitor points",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 159,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Walgreens app: earn points, save money, streamline shopping",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 160,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User requested summary of WIRED video",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 161,
+    "score": null,
+    "memory_type": "episode",
+    "title": "AI-generated website code and brief medical AI response discussed",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 162,
+    "score": 0.3646,
+    "memory_type": "episode",
+    "title": "Discussion: AI vs graphic design; relationship therapy question",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 163,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Session discussion on conflict reflection, AI usefulness, and stand-up jokes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 164,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Discussion about AI capabilities and legal question on health data sales",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 165,
+    "score": null,
+    "memory_type": "episode",
+    "title": "AI cocktail prompt and 1949 movie scene prompt attempt",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 166,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Music production session: brainstorming song with Lana Del Rey influence",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 167,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Journalist discusses AI-written product review concerns",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 168,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Brainstorming AI taglines and a weekly at-home workout plan",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 169,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Session discussion on fitness, DJ playlist, and AI limits",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 170,
+    "score": null,
+    "memory_type": "episode",
+    "title": "AI-generated IG caption discussion (influencer)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 171,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Session discussion: AI near chef/translator tasks",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 172,
+    "score": null,
+    "memory_type": "episode",
+    "title": "AI can't do firefighter job (session quote)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 173,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Summary of WIRED video: AI tries 20 jobs",
+    "is_answer_memory": false
+   }
+  ]
+ },
+ "reader_pipeline_trace": {
+  "pipeline": "agentic-v1",
+  "evidence_status": "unsupported",
+  "support_status": "unsupported",
+  "facts": [
+   "On 2023-05-23, the user mentioned they recently tried HelloFresh and received a 40% discount on their first order.",
+   "On 2023-05-28, the user mentioned receiving 20% off an UberEats order the previous week, but did not specify the discount received on their first UberEats order."
+  ],
+  "initial_answer": "While you mentioned receiving a 40% discount on your first HelloFresh order, the chat history does not specify what discount (or percentage discount) you received on your first UberEats order (only noting a 20% discount on an order the previous week). Consequently, it cannot be determined whether the discount on your first HelloFresh order was higher than the discount on your first UberEats order.",
+  "inference_answer": "**Yes.** \n\nBased on your chat history:\n* You mentioned receiving a **40% discount** on your first order from **HelloFresh**.\n* For **UberEats**, you did not mention receiving a percentage discount on your *first* order (the assistant noted a $5 off promo code for new users, and you had already been using the service). You did mention receiving a **20% discount** on an UberEats order last week, which is still lower than the 40% you received from HelloFresh.",
+  "verifier_reason": "Candidate 1 accurately follows all requirements, correctly identifying that the discount for the first UberEats order was not specified and concluding that a determination cannot be made.",
+  "stages_run": [
+   "extract",
+   "answer",
+   "direct_fallback",
+   "verify"
+  ]
+ },
+ "context_chars": 105042,
+ "asof_answer_memories": [
+  "c8d3caed=active",
+  "36b5434e=active"
+ ],
+ "pipeline_status": {
+  "gov": [
+   "worked",
+   ""
+  ],
+  "mc": [
+   "worked",
+   ""
+  ],
+  "emb": [
+   "worked",
+   ""
+  ],
+  "dd": [
+   "worked",
+   ""
+  ],
+  "row": [
+   "worked",
+   ""
+  ],
+  "ent": [
+   "worked",
+   ""
+  ],
+  "mnt": [
+   "worked",
+   "answer memory as-of answer: c8d3caed=active, 36b5434e=active"
+  ],
+  "qemb": [
+   "worked",
+   ""
+  ],
+  "ss": [
+   "worked",
+   ""
+  ],
+  "eb": [
+   "worked",
+   ""
+  ],
+  "ctx": [
+   "worked",
+   ""
+  ],
+  "ext": [
+   "worked",
+   ""
+  ],
+  "ans": [
+   "failed",
+   "answer (harness agentic-v1) \u2014 comparison not synthesized"
+  ],
+  "inf": [
+   "failed",
+   "second answer repeated the miss"
+  ],
+  "ver": [
+   "worked",
+   ""
+  ],
+  "jdg": [
+   "worked",
+   "correctly rejected"
+  ]
+ },
+ "pipeline_red": [
+  "ans",
+  "inf"
+ ],
+ "label": "ANSWERED_WRONG",
+ "failed_operation": "answer (harness agentic-v1) \u2014 comparison not synthesized",
+ "why": "Coverage 100% (both discount turns in context), but the reader said the UberEats discount was unspecified instead of making the HelloFresh-vs-others comparison the gold ('Yes') requires. Answer-stage synthesis miss; both judges rejected.",
+ "note": "",
+ "my_observation": "",
+ "links": {
+  "trace": "../../../runs/lme_caura_default_60q_answer2/traces/7405e8b1.json",
+  "hypotheses": "../../../runs/lme_caura_default_60q_answer2/outputs/hypotheses.jsonl",
+  "failures_md": "../../../results/lme_caura_60q/failures.md",
+  "question_groups": "../../../runs/lme_caura_default_60q_answer2/question_groups",
+  "results": "../../../results/lme_caura_60q/per_question.json",
+  "agent_memories_dump": "../dump/memories.dump.jsonl"
+ }
+}

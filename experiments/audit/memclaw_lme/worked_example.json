@@ -1,0 +1,93 @@
+{
+ "query": "I received a piece of jewelry last Saturday from whom?",
+ "query_embedding_dim": 1024,
+ "constants": {
+  "SCORE_FORMULA": 0,
+  "SIMILARITY_BLEND": 0.85,
+  "FTS_WEIGHT": 0.3,
+  "FTS_RANK_SCALE": 6.0,
+  "FRESHNESS_FLOOR": 0.7,
+  "freshness_reference": 0
+ },
+ "rank1_seed": {
+  "id": "e29f45cf-d355-428e-89fd-b90b6cfa4764",
+  "recorded_score": 0.3638,
+  "memory_type": "task",
+  "weight": 0.3,
+  "status": "active",
+  "created_at": "2026-11-25T10:38:48.088551+00:00",
+  "vec_sim": 0.5403483397080012,
+  "raw_fts": 0,
+  "raw_ts_rank_cd": 0.0,
+  "fts_score": 0.0,
+  "similarity": 0.37824383779560083,
+  "base_score": 0.36650726212626067,
+  "freshness_answer_time": 0.9926481583971065,
+  "status_penalty": 1.0,
+  "reconstructed_score": 0.36381275878879826
+ },
+ "rank104_answer_memory": {
+  "id": "6f7f5876-7414-419f-981f-29c1e6d6ce7c",
+  "recorded_score": null,
+  "note": "sibling-expanded, never scored by memory_scored_search; this is what its scored value WOULD have been",
+  "memory_type": "preference",
+  "weight": 0.3,
+  "status": "active",
+  "created_at": "2026-11-25T10:48:33.867375+00:00",
+  "vec_sim": 0.5647691565476842,
+  "raw_fts": 0,
+  "raw_ts_rank_cd": 0.0,
+  "fts_score": 0.0,
+  "similarity": 0.39533840958337896,
+  "base_score": 0.3810376481458721,
+  "freshness_answer_time": 0.9994013115237348,
+  "status_penalty": 1.0,
+  "reconstructed_score": 0.380809525296904
+ },
+ "rank1_match": {
+  "reconstructed": 0.36381275878879826,
+  "recorded": 0.3638,
+  "abs_error": 1.2758788798250542e-05
+ },
+ "candidate_selection": {
+  "ann_pool_size": 0,
+  "candidate_pool_size": 0,
+  "mechanism": "full scan; ORDER BY score DESC LIMIT top_k (candidate_pool_size=0 \u2192 pool ordered by the full boost-distorted score, not similarity; no ANN approximate search). postgres_service.py:5412.",
+  "n_memories": 893,
+  "answer_memory_score_rank": 4,
+  "answer_memory_similarity_rank": 2,
+  "top5": [
+   {
+    "rank": 1,
+    "score": 0.3874,
+    "type": "task",
+    "id": "0c9b41b2"
+   },
+   {
+    "rank": 2,
+    "score": 0.385,
+    "type": "episode",
+    "id": "937164dd"
+   },
+   {
+    "rank": 3,
+    "score": 0.3826,
+    "type": "fact",
+    "id": "f22c9c9d"
+   },
+   {
+    "rank": 4,
+    "score": 0.3808,
+    "type": "preference",
+    "id": "6f7f5876"
+   },
+   {
+    "rank": 5,
+    "score": 0.3805,
+    "type": "preference",
+    "id": "d6183aff"
+   }
+  ],
+  "finding": "The answer memory ranks #4 of 893 by the server's own ORDER BY score DESC \u2014 it was NOT outside the pool. Its final score wins (top-4). The trace's 'rank 104 / score none' is a harness sibling-grouping artifact (scores recorded for 9 session seeds only), not the server ranking."
+ }
+}

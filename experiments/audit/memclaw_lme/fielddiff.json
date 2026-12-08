@@ -1,0 +1,62 @@
+{
+ "agents": 60,
+ "rows_dump": 55821,
+ "rows_live": 55821,
+ "ids_only_in_dump": 0,
+ "ids_only_in_live": 0,
+ "common_ids": 55821,
+ "per_column_rows_differing": {
+  "content_hash": 0,
+  "memory_type": 0,
+  "title": 0,
+  "summary": 0,
+  "weight": 0,
+  "status": 670,
+  "embedding_present": 0,
+  "ts_valid_start": 0,
+  "ts_valid_end": 0,
+  "observed_at": 0,
+  "deleted": 0
+ },
+ "examples": {
+  "content_hash": [],
+  "memory_type": [],
+  "title": [],
+  "summary": [],
+  "weight": [],
+  "status": [
+   {
+    "id": "c13a2de0-e177-4842-8b51-9cabdd4c6137",
+    "dump": "active",
+    "live": "conflicted"
+   },
+   {
+    "id": "71478f1c-7a53-448e-9a18-aaeb3036d71b",
+    "dump": "active",
+    "live": "conflicted"
+   },
+   {
+    "id": "0099cf28-c025-4b50-8eb3-13e8fb3150d2",
+    "dump": "active",
+    "live": "archived"
+   }
+  ],
+  "embedding_present": [],
+  "ts_valid_start": [],
+  "ts_valid_end": [],
+  "observed_at": [],
+  "deleted": []
+ },
+ "label_completeness_dump": {
+  "rows": 52921,
+  "null_title": 1559,
+  "null_summary": 1559,
+  "weight_default_0_5": 6918
+ },
+ "label_completeness_live": {
+  "rows": 52921,
+  "null_title": 1559,
+  "null_summary": 1559,
+  "weight_default_0_5": 6918
+ }
+}

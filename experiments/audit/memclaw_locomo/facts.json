@@ -1,0 +1,211 @@
+{
+ "store": "LoCoMo conv 0",
+ "agents": [
+  "locomo-conv-0"
+ ],
+ "live_db": "caura",
+ "dump_db": null,
+ "tables": {
+  "agent_activity_digests": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "agent_sessions": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "agent_tombstones": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "agents": {
+   "scope": "AGENT",
+   "live_rows": 1
+  },
+  "alembic_version": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1
+  },
+  "analysis_reports": {
+   "scope": "FLEET",
+   "live_rows": 0
+  },
+  "audit_chain_head": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1
+  },
+  "audit_log": {
+   "scope": "AGENT",
+   "live_rows": 35
+  },
+  "background_model_budgets": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1
+  },
+  "background_model_reservations": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 1128
+  },
+  "background_model_work": {
+   "scope": "MEMID",
+   "live_rows": 0
+  },
+  "background_task_log": {
+   "scope": "MEMID",
+   "live_rows": 61
+  },
+  "baton_recipient": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "capability_usage": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 359
+  },
+  "dedup_reviews": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "documents": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "entities": {
+   "scope": "FLEET",
+   "live_rows": 276
+  },
+  "fleet_commands": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "fleet_nodes": {
+   "scope": "FLEET",
+   "live_rows": 0
+  },
+  "forge_rejected_fingerprints": {
+   "scope": "FLEET",
+   "live_rows": 0
+  },
+  "idempotency_responses": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "keystone_fetches": {
+   "scope": "FLEET",
+   "live_rows": 0
+  },
+  "keystone_versions": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "lifecycle_audit": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 77
+  },
+  "llm_usage_minutes": {
+   "scope": "AGENT",
+   "live_rows": 84
+  },
+  "memories": {
+   "scope": "AGENT",
+   "live_rows": 23
+  },
+  "memory_conflicts": {
+   "scope": "FLEET",
+   "live_rows": 0
+  },
+  "memory_correction": {
+   "scope": "MEMID",
+   "live_rows": 0
+  },
+  "memory_correction_recipient": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "memory_derivations": {
+   "scope": "MEMID",
+   "live_rows": 0
+  },
+  "memory_entity_links": {
+   "scope": "MEMID",
+   "live_rows": 401
+  },
+  "memory_exposure": {
+   "scope": "AGENT",
+   "live_rows": 23
+  },
+  "memory_origins": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "memory_projections": {
+   "scope": "MEMID",
+   "live_rows": 0
+  },
+  "memory_reuse": {
+   "scope": "MEMID",
+   "live_rows": 0
+  },
+  "organization_settings": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "organization_settings_audit": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "projection_models": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "recall_candidate": {
+   "scope": "REVID",
+   "live_rows": 0
+  },
+  "recall_event": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "relation_evidence": {
+   "scope": "RELID",
+   "live_rows": 236
+  },
+  "relations": {
+   "scope": "FLEET",
+   "live_rows": 232
+  },
+  "session_traces": {
+   "scope": "AGENT",
+   "live_rows": 0
+  },
+  "tenant_suppression": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 0
+  },
+  "tenant_usage_counters": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 2
+  },
+  "usage_flush_batches": {
+   "scope": "SHARED",
+   "live_rows_wholedb": 2268
+  },
+  "value_usage_minutes": {
+   "scope": "AGENT",
+   "live_rows": 15
+  }
+ },
+ "exported_files": {
+  "agents.live.jsonl": 1,
+  "audit_log.live.jsonl": 35,
+  "background_task_log.live.jsonl": 61,
+  "entities.live.jsonl": 276,
+  "llm_usage_minutes.live.jsonl": 84,
+  "memories.live.jsonl": 23,
+  "memory_entity_links.live.jsonl": 401,
+  "memory_exposure.live.jsonl": 23,
+  "relation_evidence.live.jsonl": 236,
+  "relations.live.jsonl": 232,
+  "value_usage_minutes.live.jsonl": 15
+ }
+}

@@ -1,0 +1,15 @@
+{"id":625,"minute":"2026-11-27T14:07:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.count","quantity":33}
+{"id":626,"minute":"2026-11-27T14:07:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.results","quantity":759}
+{"id":627,"minute":"2026-11-27T14:07:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.returned_tokens","quantity":485991}
+{"id":646,"minute":"2026-11-27T14:08:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.count","quantity":20}
+{"id":647,"minute":"2026-11-27T14:08:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.results","quantity":460}
+{"id":648,"minute":"2026-11-27T14:08:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.returned_tokens","quantity":294540}
+{"id":658,"minute":"2026-11-27T14:09:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.count","quantity":42}
+{"id":659,"minute":"2026-11-27T14:09:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.results","quantity":966}
+{"id":660,"minute":"2026-11-27T14:09:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.returned_tokens","quantity":618534}
+{"id":682,"minute":"2026-11-27T14:10:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.count","quantity":56}
+{"id":683,"minute":"2026-11-27T14:10:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.results","quantity":1288}
+{"id":684,"minute":"2026-11-27T14:10:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.returned_tokens","quantity":824712}
+{"id":700,"minute":"2026-11-27T14:11:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.count","quantity":1}
+{"id":701,"minute":"2026-11-27T14:11:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.results","quantity":23}
+{"id":702,"minute":"2026-11-27T14:11:00+00:00","tenant_id":"default","agent_id":"locomo-conv-0","fleet_id":"","operation":"search","metric":"recall.returned_tokens","quantity":14727}

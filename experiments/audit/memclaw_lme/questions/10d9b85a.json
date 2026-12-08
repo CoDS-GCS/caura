@@ -1,0 +1,1426 @@
+{
+ "question_id": "10d9b85a",
+ "store": "lme",
+ "question_type": "multi-session",
+ "question": "How many days did I spend attending workshops, lectures, and conferences in April?",
+ "question_date": "2023/05/01 (Mon) 23:15",
+ "gold_answer": "3 days",
+ "our_answer": "You mentioned attending a lecture on sustainable development at the public library on April 10th. Based on the chat history, you spent 1 day attending workshops, lectures, or conferences in April.",
+ "verdicts": {
+  "gpt-4o": {
+   "correct": false,
+   "reason": "No.",
+   "model_resolved": "gpt-4o-2024-08-06"
+  },
+  "gemini-3.5-flash-lite": {
+   "correct": false,
+   "reason": "no"
+  }
+ },
+ "source_turns": [
+  {
+   "dataset_session_id": "answer_e0585cb5_2",
+   "session_date": "2023/05/01 (Mon) 16:19",
+   "turn_index_header": 1,
+   "role": "user",
+   "text": "I'm looking for some resources on urban planning and sustainable development. Do you know any good online courses or books on the topic? By the way, I recently attended a lecture on sustainable development at the public library on the 10th of April, and it got me interested in learning more.",
+   "stored": true,
+   "memory": {
+    "id": "f3d7a4ad-6885-4786-9ea6-b3f75783b748",
+    "memory_type": "task",
+    "status": "active",
+    "ts_valid_start": "2023-05-01T01:13:00+00:00",
+    "created_at": "2026-11-25T09:31:22.659565+00:00",
+    "weight": 0.5,
+    "contains_gold": false,
+    "rank": 0,
+    "retrieval_kind": "sibling-expanded (no recorded score)",
+    "in_context": true,
+    "dump_line": 501,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:31:22.659565+00:00",
+     "changed_in_window": null
+    }
+   }
+  },
+  {
+   "dataset_session_id": "answer_e0585cb5_1",
+   "session_date": "2023/05/01 (Mon) 20:24",
+   "turn_index_header": 3,
+   "role": "user",
+   "text": "I actually learned about standardization and normalization in a 2-day workshop I attended on the 17th and 18th of April, but I'm still a bit unclear on when to use each. The workshop covered a lot of topics, including supervised learning and deep learning, but I didn't get a chance to ask about this specific question. Can you give me an example of when you would use standardization over normalization?",
+   "stored": true,
+   "memory": {
+    "id": "35d7da2e-8e75-4d5f-a6bb-4a9b5191f319",
+    "memory_type": "fact",
+    "status": "active",
+    "ts_valid_start": "2023-05-01T01:13:00+00:00",
+    "created_at": "2026-11-25T09:31:22.659567+00:00",
+    "weight": 0.6,
+    "contains_gold": false,
+    "rank": 2,
+    "retrieval_kind": "sibling-expanded (no recorded score)",
+    "in_context": false,
+    "dump_line": 503,
+    "dump_file": "../dump/memories.dump.jsonl",
+    "asof": {
+     "current": "active",
+     "as_of": "active",
+     "deleted": false,
+     "status_changed_at": null,
+     "created_at": "2026-11-25T09:31:22.659567+00:00",
+     "changed_in_window": null
+    }
+   }
+  }
+ ],
+ "answer_memory_rank": 0,
+ "answer_memory_in_context": true,
+ "coverage": 0.5,
+ "evidence_coverage_recorded": {
+  "gold_turns": 2,
+  "gold_turns_present": 1,
+  "fully_covered": false
+ },
+ "retrieval": {
+  "retrieved_count": 175,
+  "scored_seeds": 6,
+  "note": "harness retrieved list is sibling-grouped; the server score is recorded only for the session-representative seed turns, so list position is NOT a score rank. 'in context?' is the decisive retrieval signal.",
+  "full_list": [
+   {
+    "pos": 0,
+    "score": null,
+    "memory_type": "task",
+    "title": "Fitness goal setting and workout routine planning",
+    "is_answer_memory": true
+   },
+   {
+    "pos": 1,
+    "score": null,
+    "memory_type": "task",
+    "title": "Assisting user with fitness goal setting",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 2,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Guidelines for setting fitness goals",
+    "is_answer_memory": true
+   },
+   {
+    "pos": 3,
+    "score": null,
+    "memory_type": "fact",
+    "title": "General fitness goal setting advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 4,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Fitness goal setting advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 5,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Preference for specific and measurable goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 6,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Guidelines for setting daily step count goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 7,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Guidelines for setting daily step count goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 8,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for increasing daily step count",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 9,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Personal fitness goal: increase daily steps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 10,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User fitness goal: increase daily steps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 11,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fitness tracking metrics and guidelines",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 12,
+    "score": 0.3552,
+    "memory_type": "fact",
+    "title": "Health and fitness tracking metrics",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 13,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User health tracking preference",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 14,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Interest in fitness tracking metrics",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 15,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Benefits of tracking heart rate and calorie burn",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 16,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fitness Tracker Heart Rate Zones and Monitoring",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 17,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Understanding Calorie Burn and Fitness Tracking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 18,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Fitness tracking guidance using heart rate and calorie data",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 19,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User interest in fitness tracking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 20,
+    "score": null,
+    "memory_type": "task",
+    "title": "Request for heart rate training guidance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 21,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Method for calculating target heart rate zones",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 22,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Heart rate training zones and calculation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 23,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Heart rate zone training guidelines",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 24,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Heart rate data for workout optimization",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 25,
+    "score": null,
+    "memory_type": "task",
+    "title": "Inquiry on using heart rate data for fitness tracking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 26,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Using heart rate data for fitness tracking and workout adjustment",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 27,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Principles of fitness progression and heart rate monitoring",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 28,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Heart rate data analysis and workout adjustment recommendations",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 29,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User seeks apps/tools to manage tasks efficiently",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 30,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Task management app suggestions (Trello, Asana, Todoist, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 31,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Suggested productivity apps and tools for task management",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 32,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Suggested task-management apps and automation tools",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 33,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User trialing Todoist/RescueTime; mental health journey",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 34,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User tried Todoist and RescueTime; mental health prioritization",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 35,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User tried Todoist/RescueTime and discussed mental health journey",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 36,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User tries Todoist and RescueTime; shares mental health journey",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 37,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User asks for mindfulness/meditation learning resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 38,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Book and resource recommendations for mindfulness/meditation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 39,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Mindfulness and meditation resources (apps, websites, teachers)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 40,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Mindfulness learning resources and consistency advice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 41,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meditation habit goal: 3x/week with Headspace",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 42,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User considers meditating 3x/week after trying Headspace",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 43,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Meditate 3x/week using Headspace",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 44,
+    "score": 0.3816,
+    "memory_type": "preference",
+    "title": "Meditate 3x/week using Headspace",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 45,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User requests periodic check-ins for accountability",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 46,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Scheduled weekly meditation check-in",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 47,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Meditation check-in and accountability reminder",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 48,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about correlation between mental health and work productivity",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 49,
+    "score": null,
+    "memory_type": "fact",
+    "title": "AI clarifies no personal anxiety/depression; discusses mental health-productivit",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 50,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Mindfulness and support may help anxiety/depression symptoms",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 51,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga goal-setting advice request",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 52,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Yoga goal-setting advice session (2023-05-01)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 53,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Advice on setting SMART yoga practice goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 54,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga goal-setting advice: progress over perfection",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 55,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Yoga goal-setting advice: listen to your body, seek feedback",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 56,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Example yoga practice goals and encouragement",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 57,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Using SMART goals and measuring progress for yoga",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 58,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Measuring SMART goals with yoga app tracking",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 59,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Ways to quantify yoga progress with SMART goals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 60,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Using yoga app tracking to quantify SMART goal progress",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 61,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Using yoga app tracking to quantify SMART goal progress",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 62,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User likes journaling/self-assessment to track morning practice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 63,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests journaling framework for morning practice",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 64,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Journaling and self-assessment for morning yoga progress",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 65,
+    "score": null,
+    "memory_type": "plan",
+    "title": "Daily journaling and self-assessment prompts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 66,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User likes journaling and self-assessment to track progress",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 67,
+    "score": 0.3542,
+    "memory_type": "preference",
+    "title": "User likes journaling/self-assessment to track progress",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 68,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Interest in restorative yoga at home",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 69,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests restorative yoga routine tips",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 70,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Restorative yoga props: bolsters, blocks, straps, blankets",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 71,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Restorative yoga routine guidance",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 72,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Tips for incorporating restorative yoga",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 73,
+    "score": null,
+    "memory_type": "preference",
+    "title": "User considering restorative yoga with app reminders",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 74,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests finding restorative yoga classes in app",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 75,
+    "score": null,
+    "memory_type": "task",
+    "title": "Find restorative yoga classes in the yoga app",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 76,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discusses adding restorative yoga with app reminders",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 77,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User considers adding restorative yoga to daily routine",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 78,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User plans to search restorative yoga classes on app",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 79,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for exercise motivation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 80,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for maintaining an exercise routine",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 81,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for maintaining an exercise routine",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 82,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for exercise motivation",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 83,
+    "score": null,
+    "memory_type": "task",
+    "title": "Request for guided meditation suggestions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 84,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Recommendations for guided meditation apps",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 85,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Meditation app recommendations",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 86,
+    "score": 0.3496,
+    "memory_type": "fact",
+    "title": "Recommended guided meditation resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 87,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Recommended guided meditation resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 88,
+    "score": null,
+    "memory_type": "task",
+    "title": "User inquiry regarding Best Buy laptop sales",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 89,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant offered ways to find upcoming Best Buy laptop deals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 90,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Best Buy discount and sales information",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 91,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Best Buy discount tracking strategies",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 92,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Best Buy laptop sales/discount timing and example deals",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 93,
+    "score": null,
+    "memory_type": "task",
+    "title": "Research MacBook Air discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 94,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests ways to find MacBook Air discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 95,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Apple MacBook Air discount options",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 96,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Check Best Buy and Apple sites for MacBook Air promotions",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 97,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Best Buy MacBook Air discounts (refurbished/open-box)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 98,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about Bed Bath & Beyond discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 99,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Bed Bath & Beyond appliance discounts (stand mixers, slow cookers)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 100,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Bed Bath & Beyond kitchen appliance discounts (stand mixer, slow cooker)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 101,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Asked about Bed Bath & Beyond discounts for kitchen appliances",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 102,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about kitchen appliances on sale",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 103,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Kitchen appliance sale recommendations (coffee makers, blenders)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 104,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Kitchen appliance sale recommendations (May 1, 2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 105,
+    "score": null,
+    "memory_type": "task",
+    "title": "Check for sales/discounts on small kitchen gadgets",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 106,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Bed Bath & Beyond discounts on small kitchen gadgets (2023)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 107,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Sales/discounts for small kitchen gadgets (Bed Bath & Beyond)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 108,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about sales/discounts on cookbooks",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 109,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Cookbook sales information at Bed Bath & Beyond",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 110,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Cookbook discounts and sales (Bed Bath & Beyond)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 111,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about cookbook sales/discounts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 112,
+    "score": 0.4279,
+    "memory_type": "episode",
+    "title": "User asked for urban planning & sustainable development resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 113,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for urban planning & sustainable development resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 114,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online courses on urban planning & sustainable development",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 115,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Urban planning & sustainable development book recommendations",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 116,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Online resources for urban planning & sustainable development",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 117,
+    "score": null,
+    "memory_type": "task",
+    "title": "User asks about Coursera Sustainable Development course structure and instructor",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 118,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development is a 4-course specialization",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 119,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course structure (4 courses, 4 weeks each)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 120,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course taught by Dr. Jonathan T. Overpeck",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 121,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course expectations and certification",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 122,
+    "score": null,
+    "memory_type": "task",
+    "title": "User asks about Dr. Jonathan T. Overpeck background",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 123,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Jonathan T. Overpeck background and research focus",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 124,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Jonathan T. Overpeck research focus areas",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 125,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Jonathan T. Overpeck research and publications",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 126,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Jonathan T. Overpeck honors and research focus",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 127,
+    "score": null,
+    "memory_type": "task",
+    "title": "Request info on Dr. Overpeck sea-level rise research",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 128,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Jonathan Overpeck contributions to sea-level rise",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 129,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Overpeck sea-level rise papers (2015-2019)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 130,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Overpeck sea-level rise reports and projects (NOAA/initiatives)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 131,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Dr. Overpeck sea-level rise roles in major reports/projects",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 132,
+    "score": null,
+    "memory_type": "task",
+    "title": "Explore Climate & Sea-Level Rise initiative goals/outcomes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 133,
+    "score": null,
+    "memory_type": "fact",
+    "title": "C&SLR Initiative overview (UA, 2010\u20132014)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 134,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Climate & Sea-Level Rise initiative goals and outcomes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 135,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Climate & Sea-Level Rise initiative goals and outcomes",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 136,
+    "score": null,
+    "memory_type": "fact",
+    "title": "C&SLR initiative supported policy and decision-making",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 137,
+    "score": null,
+    "memory_type": "fact",
+    "title": "C&SLR Initiative publications and products (2012-2014)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 138,
+    "score": null,
+    "memory_type": "fact",
+    "title": "C&SLR Initiative outcomes informed policy and coastal planning",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 139,
+    "score": null,
+    "memory_type": "task",
+    "title": "Explore Coursera Sustainable Development course assignments/projects",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 140,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development (UMich) specialization overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 141,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course: quizzes, readings, forums, case studies",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 142,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course: group projects overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 143,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development final project capstone overview",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 144,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Coursera Sustainable Development course assignments and grading",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 145,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Tips for completing Coursera Sustainable Development course",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 146,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Wants electronic music artist recommendations like R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 147,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Recommendations for electronic artists like R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 148,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Recommendations for electronic artists like R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 149,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music recommendations similar to R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 150,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Requested electronic music artist recommendations like R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 151,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked for music festivals with similar artists",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 152,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Suggested music festivals similar to R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 153,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music festival recommendations with similar electronic/indie acts",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 154,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music festivals with similar artists (R\u00dcF\u00dcS DU SOL, ODESZA, etc.)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 155,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music festival lineup guidance for similar artists",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 156,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Request for music streaming platforms with exclusive live recordings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 157,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Mixcloud Select offers exclusive live recordings and BTS content",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 158,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music streaming platforms with exclusive live recordings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 159,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music streaming platforms with exclusive live recordings",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 160,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music streaming platforms with exclusive live recordings & BTS content",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 161,
+    "score": null,
+    "memory_type": "preference",
+    "title": "R\u00dcF\u00dcS DU SOL live next month; ask about exclusive platform content",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 162,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asked about exclusive content for R\u00dcF\u00dcS DU SOL live",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 163,
+    "score": null,
+    "memory_type": "fact",
+    "title": "R\u00dcF\u00dcS DU SOL exclusive content on Mixcloud Select, Apple Music, Beatport Live",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 164,
+    "score": null,
+    "memory_type": "fact",
+    "title": "SoundCloud exclusive content for R\u00dcF\u00dcS DU SOL",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 165,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Exclusive content for R\u00dcF\u00dcS DU SOL and similar artists",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 166,
+    "score": null,
+    "memory_type": "preference",
+    "title": "Interest in music production podcasts/courses",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 167,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User excited about seeing R\u00dcF\u00dcS DU SOL; asks for music industry resources",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 168,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Podcasts for music production and industry learning",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 169,
+    "score": 0.3498,
+    "memory_type": "fact",
+    "title": "Online courses for music production (Ableton, Soundfly, Coursera, Udemy)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 170,
+    "score": null,
+    "memory_type": "fact",
+    "title": "Music production learning resources (YouTube channels)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 171,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User asks about volunteering at UC Theatre",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 172,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Assistant suggests volunteering at UC Theatre",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 173,
+    "score": null,
+    "memory_type": "episode",
+    "title": "Volunteer opportunities at UC Theatre (event staffing, marketing, outreach)",
+    "is_answer_memory": false
+   },
+   {
+    "pos": 174,
+    "score": null,
+    "memory_type": "episode",
+    "title": "User discussed volunteering at UC Theatre",
+    "is_answer_memory": false
+   }
+  ]
+ },
+ "reader_pipeline_trace": {
+  "pipeline": "agentic-v1",
+  "evidence_status": "inferable",
+  "support_status": "inferable",
+  "facts": [
+   "On May 1, 2023, the user mentioned having attended a lecture on sustainable development at the public library on April 10th."
+  ],
+  "initial_answer": "You mentioned attending a lecture on sustainable development at the public library on April 10th. Based on the chat history, you spent 1 day attending workshops, lectures, or conferences in April.",
+  "inference_answer": "You mentioned attending a lecture on sustainable development at the public library on April 10th. Based on the chat history, you spent 1 day attending workshops, lectures, or conferences in April.",
+  "verifier_reason": "Both candidates are identical, fully grounded in the extracted facts, and accurately fulfill all prompt requirements.",
+  "stages_run": [
+   "extract",
+   "answer",
+   "infer",
+   "verify"
+  ]
+ },
+ "context_chars": 100637,
+ "asof_answer_memories": [
+  "f3d7a4ad=active",
+  "35d7da2e=active"
+ ],
+ "pipeline_status": {
+  "gov": [
+   "worked",
+   ""
+  ],
+  "mc": [
+   "worked",
+   ""
+  ],
+  "emb": [
+   "worked",
+   ""
+  ],
+  "dd": [
+   "worked",
+   ""
+  ],
+  "row": [
+   "worked",
+   ""
+  ],
+  "ent": [
+   "worked",
+   ""
+  ],
+  "mnt": [
+   "worked",
+   "answer memory as-of answer: f3d7a4ad=active, 35d7da2e=active"
+  ],
+  "qemb": [
+   "worked",
+   ""
+  ],
+  "ss": [
+   "worked",
+   ""
+  ],
+  "eb": [
+   "worked",
+   ""
+  ],
+  "ctx": [
+   "failed",
+   "context assembly (harness sibling-expansion) \u2014 budget-governed expansion filled before reaching this session"
+  ],
+  "ext": [
+   "worked",
+   ""
+  ],
+  "ans": [
+   "worked",
+   ""
+  ],
+  "inf": [
+   "worked",
+   ""
+  ],
+  "ver": [
+   "worked",
+   ""
+  ],
+  "jdg": [
+   "worked",
+   ""
+  ]
+ },
+ "pipeline_red": [
+  "ctx"
+ ],
+ "label": "RANKED_LOW",
+ "failed_operation": "context assembly (harness sibling-expansion) \u2014 budget-governed expansion filled before reaching this session",
+ "why": "Coverage 1/2: the 2-day-workshop turn (session f59f348ad9bf) is stored, passes the vec_sim>=0.3 floor (vec_sim 0.42), and ranks ~#63 of 885 by final score so it is within the server's 151 candidates \u2014 but the harness sibling-expansion walks candidates in score order expanding whole sessions only until the --context-budget 150000 fills, and the ~7 higher-scoring sessions exhausted the budget first, so this session never reached the reader context. With only 1 of 2 required turns in context the reader counted '1 day' vs gold '3 days'.",
+ "note": "min_similarity did NOT cause this: the relevance floor compares vec_sim (passes_relevance_filter, core-api/search_trim.py), and this turn's vec_sim is 0.42 >= the 0.3 floor (731 of 885 of this agent's memories pass the floor for this query). The cut is the budget-governed sibling-expansion (provider caura.py:835-841), i.e. context assembly.",
+ "my_observation": "",
+ "links": {
+  "trace": "../../../runs/lme_caura_default_60q_answer2/traces/10d9b85a.json",
+  "hypotheses": "../../../runs/lme_caura_default_60q_answer2/outputs/hypotheses.jsonl",
+  "failures_md": "../../../results/lme_caura_60q/failures.md",
+  "question_groups": "../../../runs/lme_caura_default_60q_answer2/question_groups",
+  "results": "../../../results/lme_caura_60q/per_question.json",
+  "agent_memories_dump": "../dump/memories.dump.jsonl"
+ }
+}
